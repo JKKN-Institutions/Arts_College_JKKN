@@ -1,6 +1,7 @@
 'use client';
 
 import ProgrammeEnquirySection from "@/components/lead/ProgrammeEnquirySection";
+import { FEE_YEAR, mqFee } from "@/data/self-finance-fees";
 import BrochureWhatsAppLink from "@/components/lead/BrochureWhatsAppLink";
 import { useState, useEffect, useRef } from 'react';
 import Image from 'next/image';
@@ -23,7 +24,8 @@ import {
   Clock,
   Target,
   Globe,
-  FileText
+  FileText,
+  DollarSign
 } from 'lucide-react';
 import CountUp from '@/components/ui/CountUp';
 import Marquee from '@/components/ui/Marquee';
@@ -286,6 +288,10 @@ export default function BCAPage() {
                 <div className="flex items-center gap-2 bg-white/70 backdrop-blur-sm px-4 py-2 rounded-lg border border-white/80 text-gray-900">
                   <Users className="w-5 h-5 text-brand-green" />
                   <span>Full-Time Programme</span>
+                </div>
+                <div className="flex items-center gap-2 bg-white/70 backdrop-blur-sm px-4 py-2 rounded-lg border border-white/80 text-gray-900">
+                  <DollarSign className="w-5 h-5 shrink-0 text-brand-green" />
+                  <span>{mqFee('self-finance/ug/bca')} Annual Fee (MQ) {FEE_YEAR} · GQ: As Per Government Norm</span>
                 </div>
               </div>
 

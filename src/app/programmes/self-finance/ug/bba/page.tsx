@@ -1,6 +1,7 @@
 'use client';
 
 import ProgrammeEnquirySection from "@/components/lead/ProgrammeEnquirySection";
+import { FEE_YEAR, mqFee } from "@/data/self-finance-fees";
 import BrochureWhatsAppLink from "@/components/lead/BrochureWhatsAppLink";
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
@@ -177,6 +178,7 @@ export default function BBAPage() {
           <div className="container mx-auto px-4">
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-6xl mx-auto">
               {[
+                { icon: <DollarSign className="w-7 h-7" />, stat: mqFee('self-finance/ug/bba'), title: 'Annual Fee (MQ)', desc: `${FEE_YEAR} · GQ: As Per Government Norm` },
                 { icon: <GraduationCap className="w-7 h-7" />, stat: 'NAAC', title: 'Accredited', desc: 'Quality assured education' },
                 { icon: <Rocket className="w-7 h-7" />, stat: 'MBA', title: 'Pathway Ready', desc: 'Direct MBA preparation' },
                 { icon: <CheckCircle2 className="w-7 h-7" />, stat: 'Industry', title: 'Internships', desc: 'Real-world experience' },

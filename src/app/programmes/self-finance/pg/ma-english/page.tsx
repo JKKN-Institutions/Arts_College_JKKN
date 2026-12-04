@@ -1,10 +1,11 @@
 ﻿'use client';
 
 import ProgrammeEnquirySection from "@/components/lead/ProgrammeEnquirySection";
+import { FEE_YEAR, mqFee } from "@/data/self-finance-fees";
 import BrochureWhatsAppLink from "@/components/lead/BrochureWhatsAppLink";
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
-import { BookOpen, Users, Award, Briefcase, Library, GraduationCap, Building2, Lightbulb, CheckCircle2, Clock, FileText, Globe, ChevronDown, ArrowRight, Sparkles, Target, Pen, Mic, Search, FlaskConical } from 'lucide-react';
+import { BookOpen, Users, Award, DollarSign, Briefcase, Library, GraduationCap, Building2, Lightbulb, CheckCircle2, Clock, FileText, Globe, ChevronDown, ArrowRight, Sparkles, Target, Pen, Mic, Search, FlaskConical } from 'lucide-react';
 import CountUp from '@/components/ui/CountUp';
 import Marquee from '@/components/ui/Marquee';
 
@@ -122,6 +123,7 @@ export default function MAEnglishPage() {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-6xl mx-auto">
             {[
+              { icon: <DollarSign className="w-7 h-7" />, stat: mqFee('self-finance/pg/ma-english'), title: 'Annual Fee (MQ)', desc: `${FEE_YEAR} · GQ: As Per Government Norm` },
               { icon: <GraduationCap className="w-7 h-7" />, stat: 'NAAC', title: 'Accredited, Grade B', desc: 'Quality assured postgraduate education' },
               { icon: <Users className="w-7 h-7" />, stat: '10:1', title: 'Learners per Senior Learner', desc: 'Personalized mentorship' },
             ].map((card, idx) => (

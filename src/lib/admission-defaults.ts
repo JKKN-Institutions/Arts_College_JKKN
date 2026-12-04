@@ -8,6 +8,7 @@ import {
   FACTS_CHECKED,
   SANCTIONED_SEATS,
 } from "@/data/admission-facts";
+import { SELF_FINANCE_FEES } from "@/data/self-finance-fees";
 
 export interface AdmissionFAQ {
   question: string;
@@ -37,32 +38,8 @@ export interface AdmissionContent {
 }
 
 // ─────────────────────────────────────────────────────────────────────────
-// Per-programme Self-Finance MQ annual fees (₹)
-// Mirrors the fee table in src/app/admissions/page.tsx
-// ─────────────────────────────────────────────────────────────────────────
-const SELF_FINANCE_FEES: Record<string, number> = {
-  "self-finance/ug/ba-english": 24500,
-  "self-finance/ug/bba": 25500,
-  "self-finance/ug/bca": 33000,
-  "self-finance/ug/bcom-ca": 34000,
-  "self-finance/ug/bcom-ai": 34000,
-  "self-finance/ug/bsc-ai-ds": 34000,
-  "self-finance/ug/bsc-computer-science": 34000,
-  "self-finance/ug/bsc-cs-cyber-security": 32000,
-  "self-finance/ug/bsc-microbiology": 34000,
-  "self-finance/ug/bsc-clinical-lab-technology": 32000,
-  "self-finance/ug/bsc-maths": 26000,
-  "self-finance/ug/bsc-physics": 25000,
-  "self-finance/ug/bsc-textile-fashion-designing": 32000,
-  "self-finance/ug/bsc-textile-fashion-designing-ai": 34000,
-  "self-finance/ug/bsc-visual-communication": 32000,
-  "self-finance/ug/bsc-visual-communication-ai": 34000,
-  "self-finance/pg/ma-english": 20000,
-  "self-finance/pg/mcom": 24000,
-  "self-finance/pg/msc-computer-science": 25000,
-  "self-finance/pg/msc-cs-data-analytics": 21000,
-  "self-finance/pg/msc-mathematics": 20000,
-};
+// Per-programme Self-Finance MQ annual fees (₹): SELF_FINANCE_FEES in
+// src/data/self-finance-fees.ts (moved there 2026-12-05 so the programme pages print the same numbers).
 
 // ─────────────────────────────────────────────────────────────────────────
 // Sanctioned seats, eligibility and dates live in src/data/admission-facts.ts (plan Step 4,
