@@ -2,6 +2,7 @@
 
 import ProgrammeEnquirySection from "@/components/lead/ProgrammeEnquirySection";
 import BrochureWhatsAppLink from "@/components/lead/BrochureWhatsAppLink";
+import SanctionedSeatsLine from "@/components/admissions/SanctionedSeatsLine";
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import { BookOpen, Users, Award, Briefcase, Library, GraduationCap, Building2, Lightbulb, CheckCircle2, Clock, FileText, Globe, ChevronDown, ArrowRight, Sparkles, Target, Shield, Lock, Search, Server, Cloud, Code, DollarSign } from 'lucide-react';
@@ -144,6 +145,7 @@ export default function BScCSCyberSecurityPage() {
       </section>
 
       {/* Enquiry form high on the page (DEP-109, 2026-11-13) */}
+      <SanctionedSeatsLine path="self-finance/ug/bsc-cs-cyber-security" />
       <ProgrammeEnquirySection slug="bsc-cs-cyber-security-self-finance" name={"B.Sc. CS (Cyber Security)"} category="Self-Finance" />
 
       {/* Programme Overview */}

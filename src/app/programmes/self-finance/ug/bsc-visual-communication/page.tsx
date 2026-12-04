@@ -2,6 +2,7 @@
 
 import ProgrammeEnquirySection from "@/components/lead/ProgrammeEnquirySection";
 import BrochureWhatsAppLink from "@/components/lead/BrochureWhatsAppLink";
+import SanctionedSeatsLine from "@/components/admissions/SanctionedSeatsLine";
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import { BookOpen, Users, Award, Briefcase, GraduationCap, CheckCircle2, Clock, FileText, ChevronDown, ArrowRight, Sparkles, Camera, Video, Palette, Film, Monitor, Globe, DollarSign } from 'lucide-react';
@@ -147,6 +148,7 @@ export default function BScVisualCommunicationPage() {
       </section>
 
       {/* Enquiry form high on the page (DEP-109, 2026-11-13) */}
+      <SanctionedSeatsLine path="self-finance/ug/bsc-visual-communication" />
       <ProgrammeEnquirySection slug="bsc-visual-communication-self-finance" name={"B.Sc. Visual Communication"} category="Self-Finance" />
 
       {/* Programme Overview */}

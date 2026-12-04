@@ -1,6 +1,7 @@
 ﻿'use client';
 
 import ProgrammeEnquirySection from "@/components/lead/ProgrammeEnquirySection";
+import SanctionedSeatsLine from "@/components/admissions/SanctionedSeatsLine";
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import { BookOpen, Users, Award, Briefcase, GraduationCap, CheckCircle2, Clock, FileText, ChevronDown, ArrowRight, Sparkles, Target, Calculator, LineChart, Code, BarChart3, Brain, Database, Atom, FlaskConical, PenTool, School, Building2 } from 'lucide-react';
@@ -141,6 +142,7 @@ export default function BScMathematicsSelfFinancePage() {
       </section>
 
       {/* Enquiry form high on the page: self-finance B.Sc Mathematics can be recorded in the CRM (crmCanRecord) */}
+      <SanctionedSeatsLine path="self-finance/ug/bsc-maths" />
       <ProgrammeEnquirySection slug="bsc-maths-self-finance" name={"B.Sc. Mathematics"} category="Self-Finance" />
 
       {/* Programme Overview */}

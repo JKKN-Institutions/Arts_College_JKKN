@@ -3,6 +3,7 @@
 import ProgrammeEnquirySection from "@/components/lead/ProgrammeEnquirySection";
 import { FEE_YEAR, mqFee } from "@/data/self-finance-fees";
 import BrochureWhatsAppLink from "@/components/lead/BrochureWhatsAppLink";
+import SanctionedSeatsLine from "@/components/admissions/SanctionedSeatsLine";
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import { BookOpen, Users, Award, Briefcase, GraduationCap, Building2, CheckCircle2, Clock, FileText, Globe, ChevronDown, ArrowRight, Sparkles, Target, TrendingUp, BarChart, DollarSign, UserCheck, LineChart, Lightbulb, ShoppingCart, Rocket, Package, Calendar } from 'lucide-react';
@@ -199,6 +200,7 @@ export default function BBAPage() {
         </section>
 
         {/* Enquiry form high on the page (DEP-109, 2026-11-13) */}
+        <SanctionedSeatsLine path="self-finance/ug/bba" />
         <ProgrammeEnquirySection slug="bba-self-finance" name={"BBA"} category="Self-Finance" />
 
         {/* Programme Overview */}

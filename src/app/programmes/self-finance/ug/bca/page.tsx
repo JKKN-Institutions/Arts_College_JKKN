@@ -4,6 +4,7 @@ import ProgrammeEnquirySection from "@/components/lead/ProgrammeEnquirySection";
 import { FEE_YEAR, mqFee } from "@/data/self-finance-fees";
 import BrochureWhatsAppLink from "@/components/lead/BrochureWhatsAppLink";
 import { useState, useEffect, useRef } from 'react';
+import SanctionedSeatsLine from "@/components/admissions/SanctionedSeatsLine";
 import Image from 'next/image';
 import {
   GraduationCap,
@@ -340,6 +341,7 @@ export default function BCAPage() {
       </section> */}
 
       {/* Enquiry form high on the page (DEP-109, 2026-11-13) */}
+      <SanctionedSeatsLine path="self-finance/ug/bca" />
       <ProgrammeEnquirySection slug="bca-self-finance" name={"BCA"} category="Self-Finance" />
 
       {/* Programme Overview */}

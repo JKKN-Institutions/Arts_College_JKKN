@@ -4,6 +4,7 @@ import ProgrammeEnquirySection from "@/components/lead/ProgrammeEnquirySection";
 import { FEE_YEAR, mqFee } from "@/data/self-finance-fees";
 import BrochureWhatsAppLink from "@/components/lead/BrochureWhatsAppLink";
 import { useState, useEffect, useRef } from 'react';
+import SanctionedSeatsLine from "@/components/admissions/SanctionedSeatsLine";
 import Image from 'next/image';
 import {
   GraduationCap,
@@ -381,6 +382,7 @@ export default function BComCAPage() {
       </section> */}
 
       {/* Enquiry form high on the page (DEP-109, 2026-11-13) */}
+      <SanctionedSeatsLine path="self-finance/ug/bcom-ca" />
       <ProgrammeEnquirySection slug="bcom-ca-self-finance" name={"B.Com (Computer Applications)"} category="Self-Finance" />
 
       {/* Programme Overview */}

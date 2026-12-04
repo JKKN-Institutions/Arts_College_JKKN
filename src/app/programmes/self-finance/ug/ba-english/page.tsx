@@ -3,6 +3,7 @@
 import ProgrammeEnquirySection from "@/components/lead/ProgrammeEnquirySection";
 import { FEE_YEAR, mqFee } from "@/data/self-finance-fees";
 import BrochureWhatsAppLink from "@/components/lead/BrochureWhatsAppLink";
+import SanctionedSeatsLine from "@/components/admissions/SanctionedSeatsLine";
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import { BookOpen, Users, Award, DollarSign, Briefcase, GraduationCap, Lightbulb, CheckCircle2, Clock, FileText, Globe, ChevronDown, ArrowRight, Sparkles, Target, Pen, Mic } from 'lucide-react';
@@ -142,6 +143,7 @@ export default function SFBAEnglishPage() {
       </section>
 
       {/* Enquiry form high on the page (DEP-109, 2026-11-13) */}
+      <SanctionedSeatsLine path="self-finance/ug/ba-english" />
       <ProgrammeEnquirySection slug="ba-english-self-finance" name={"B.A. English (SF)"} category="Self-Finance" />
 
       {/* Programme Overview */}

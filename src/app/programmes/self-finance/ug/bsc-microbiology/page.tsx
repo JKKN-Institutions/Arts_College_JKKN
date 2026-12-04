@@ -2,6 +2,7 @@
 
 import ProgrammeEnquirySection from "@/components/lead/ProgrammeEnquirySection";
 import BrochureWhatsAppLink from "@/components/lead/BrochureWhatsAppLink";
+import SanctionedSeatsLine from "@/components/admissions/SanctionedSeatsLine";
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import { BookOpen, Users, Award, Briefcase, Library, GraduationCap, Building2, Lightbulb, CheckCircle2, Clock, FileText, Globe, ChevronDown, ArrowRight, Sparkles, Target, Microscope, FlaskConical, TestTube, Dna, Activity, Pill, DollarSign } from 'lucide-react';
@@ -148,6 +149,7 @@ export default function BSCMicrobiologyPage() {
       </section>
 
       {/* Enquiry form high on the page (DEP-109, 2026-11-13) */}
+      <SanctionedSeatsLine path="self-finance/ug/bsc-microbiology" />
       <ProgrammeEnquirySection slug="bsc-microbiology-self-finance" name={"B.Sc. Microbiology"} category="Self-Finance" />
 
       {/* Programme Overview */}

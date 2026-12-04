@@ -2,6 +2,7 @@
 
 import ProgrammeEnquirySection from "@/components/lead/ProgrammeEnquirySection";
 import BrochureWhatsAppLink from "@/components/lead/BrochureWhatsAppLink";
+import SanctionedSeatsLine from "@/components/admissions/SanctionedSeatsLine";
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import { BookOpen, Users, Award, Briefcase, GraduationCap, Building2, CheckCircle2, Clock, FileText, Globe, ChevronDown, ArrowRight, Sparkles, Target, Palette, Scissors, Ruler, Shirt, PenTool, Layers, TrendingUp, Calendar, UserCheck, DollarSign, Database, LineChart } from 'lucide-react';
@@ -148,6 +149,7 @@ export default function BSCTextileFashionDesigningPage() {
         </section>
 
         {/* Enquiry form high on the page (DEP-109, 2026-11-13) */}
+        <SanctionedSeatsLine path="self-finance/ug/bsc-textile-fashion-designing" />
         <ProgrammeEnquirySection slug="bsc-textile-fashion-designing-self-finance" name={"B.Sc. Textile & Fashion Designing"} category="Self-Finance" />
 
         {/* Programme Overview */}

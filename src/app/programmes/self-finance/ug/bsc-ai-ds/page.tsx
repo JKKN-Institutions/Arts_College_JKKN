@@ -2,6 +2,7 @@
 
 import ProgrammeEnquirySection from "@/components/lead/ProgrammeEnquirySection";
 import BrochureWhatsAppLink from "@/components/lead/BrochureWhatsAppLink";
+import SanctionedSeatsLine from "@/components/admissions/SanctionedSeatsLine";
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import { BookOpen, Users, Award, Briefcase, Library, GraduationCap, Building2, Lightbulb, CheckCircle2, Clock, FileText, Globe, ChevronDown, ArrowRight, Sparkles, Target, Code2, Database, Brain, Cpu, TrendingUp, Eye, MessageSquare, BarChart, Radio, DollarSign } from 'lucide-react';
@@ -176,6 +177,7 @@ export default function BScAIDSPage() {
       </section>
 
       {/* Enquiry form high on the page (DEP-109, 2026-11-13) */}
+      <SanctionedSeatsLine path="self-finance/ug/bsc-ai-ds" />
       <ProgrammeEnquirySection slug="bsc-ai-ds-self-finance" name={"B.Sc. CS (AI & Data Science)"} category="Self-Finance" />
 
       {/* Programme Overview */}

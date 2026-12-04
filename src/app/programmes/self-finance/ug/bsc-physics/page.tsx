@@ -2,6 +2,7 @@
 
 import ProgrammeEnquirySection from "@/components/lead/ProgrammeEnquirySection";
 import BrochureWhatsAppLink from "@/components/lead/BrochureWhatsAppLink";
+import SanctionedSeatsLine from "@/components/admissions/SanctionedSeatsLine";
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import { BookOpen, Users, Award, Briefcase, GraduationCap, Building2, CheckCircle2, Clock, FileText, Globe, ChevronDown, ArrowRight, Sparkles, Target, Atom, Microscope, FlaskConical, Database, Zap, Brain, Calendar, UserCheck, DollarSign, TrendingUp } from 'lucide-react';
@@ -145,6 +146,7 @@ export default function BScPhysicsPage() {
         </section>
 
         {/* Enquiry form high on the page (DEP-109, 2026-11-13) */}
+        <SanctionedSeatsLine path="self-finance/ug/bsc-physics" />
         <ProgrammeEnquirySection slug="bsc-physics-self-finance" name={"B.Sc. Physics (SF)"} category="Self-Finance" />
 
         {/* Programme Overview */}
