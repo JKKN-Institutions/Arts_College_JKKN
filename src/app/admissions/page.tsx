@@ -518,7 +518,7 @@ export default function AdmissionsPage() {
 
             <div className="mt-8 bg-[#0b6d41]/5 rounded-xl p-5 border border-[#0b6d41]/10">
               <p className="text-sm text-gray-600 leading-relaxed">
-                <strong className="text-gray-800">Note:</strong> GQ (Government Quota) fees are As Per Government Norm. MQ fees shown are annual fees for the Management Quota category. Programmes marked with * are proposed and awaiting approval from Periyar University; their fees are indicative and apply only once approval is granted. For detailed fee breakdowns, hostel charges, and scholarship information, contact the admissions office.
+                <strong className="text-gray-800">Note:</strong> GQ (Government Quota) fees are As Per Government Norm. MQ fees shown are annual fees for the Management Quota category. Programmes marked with * are proposed and awaiting approval from Periyar University; their fees are indicative and apply only once approval is granted. Hostel room is ₹27,500 to ₹72,500 a year by room type and mess ₹42,500 or ₹62,500 a year. For detailed fee breakdowns and scholarship information, contact the admissions office.
               </p>
             </div>
           </div>

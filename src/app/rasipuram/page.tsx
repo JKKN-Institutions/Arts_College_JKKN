@@ -111,7 +111,7 @@ export default function RasipuramPage() {
     },
     {
       q: "Are JKKN CAS fees affordable for students from Rasipuram?",
-      a: "JKKN CAS self-finance UG fees for 2026-27 are ₹24,500 to ₹34,000 per year, PG fees are ₹20,000 to ₹25,000 per year, and aided programme fees are As Per Government Norm. Tamil Nadu government scholarships for BC, MBC, SC, and ST students are available. Merit-based concessions are also offered. Contact the admission office at +91 9345855001 for the current fee and hostel fee structure.",
+      a: "JKKN CAS self-finance UG fees for 2026-27 are ₹24,500 to ₹34,000 per year, PG fees are ₹20,000 to ₹25,000 per year, and aided programme fees are As Per Government Norm. Tamil Nadu government scholarships for BC, MBC, SC, and ST students are available. Merit-based concessions are also offered. Hostel room is ₹27,500 to ₹72,500 a year by room type and mess ₹42,500 or ₹62,500 a year.",
     },
     {
       q: "How can I apply for admission at JKKN CAS?",

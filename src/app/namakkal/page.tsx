@@ -115,7 +115,7 @@ export default function NamakkalPage() {
     },
     {
       q: "Does JKKN CAS provide hostel for Namakkal district students?",
-      a: "Yes. JKKN CAS offers separate hostel facilities for boys and girls with furnished rooms, meals, Wi-Fi, and 24-hour security. Contact the admission office for availability and fees.",
+      a: "Yes. JKKN CAS offers separate hostel facilities for boys and girls with furnished rooms, Wi-Fi, and 24-hour security. Room is ₹27,500 to ₹72,500 a year by room type and mess ₹42,500 or ₹62,500 a year. Contact the admission office for availability.",
     },
     {
       q: "How can I apply for admission at JKKN CAS?",

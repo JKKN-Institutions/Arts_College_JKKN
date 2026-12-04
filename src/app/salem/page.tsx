@@ -113,7 +113,7 @@ export default function SalemPage() {
     },
     {
       q: "How much does the hostel cost for Salem students at JKKN?",
-      a: "The hostel fee includes mess, WiFi and security. Contact the admissions office for exact annual rates.",
+      a: "Hostel room is ₹27,500 to ₹72,500 a year by room type, with WiFi and security. Mess is separate: ₹42,500 or ₹62,500 a year.",
     },
     {
       q: "Why should I choose JKKN CAS over colleges in Salem?",

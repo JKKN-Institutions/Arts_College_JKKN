@@ -170,7 +170,7 @@ export default function FeeStructurePage() {
               <p className="text-sm text-gray-600 leading-relaxed">
                 <strong className="text-gray-800">Note:</strong> GQ — Government
                 Quota fees are As Per Government Norm. MQ fees shown are annual fees
-                for the Management Quota category. Programmes marked with * are proposed and awaiting approval from Periyar University; their fees are indicative and apply only once approval is granted. College bus fee: Rs 5,500 a year (all routes). For hostel charges and
+                for the Management Quota category. Programmes marked with * are proposed and awaiting approval from Periyar University; their fees are indicative and apply only once approval is granted. College bus fee: Rs 5,500 a year (all routes). Hostel room is ₹27,500 to ₹72,500 a year by room type and mess ₹42,500 or ₹62,500 a year. For
                 scholarship information, contact the admissions office at{" "}
                 <a
                   href="tel:+919345855001"

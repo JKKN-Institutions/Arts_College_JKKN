@@ -121,7 +121,7 @@ export default function CoimbatorePage() {
     },
     {
       q: "How much does the hostel cost for Coimbatore students at JKKN?",
-      a: "The JKKN CAS hostel fee covers furnished rooms, three meals daily, WiFi, and 24/7 security. Call +91 9345855001 for the current fee structure.",
+      a: "Hostel room at JKKN CAS is ₹27,500 to ₹72,500 a year by room type, with WiFi and 24/7 security. Mess is separate: ₹42,500 or ₹62,500 a year.",
     },
     {
       q: "Why should I choose JKKN CAS over colleges in Coimbatore city?",

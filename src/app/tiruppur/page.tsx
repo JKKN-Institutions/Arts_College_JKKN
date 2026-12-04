@@ -112,7 +112,7 @@ export default function TiruppurPage() {
     },
     {
       q: "How much does the hostel cost for Tiruppur students at JKKN?",
-      a: "The JKKN CAS hostel fee includes furnished rooms, three meals a day, WiFi, and 24/7 security. Many Tiruppur students prefer the hostel for a focused academic environment. Contact the admission office at +91 9345855001 for the current fee structure.",
+      a: "Hostel room at JKKN CAS is ₹27,500 to ₹72,500 a year by room type, with WiFi and 24/7 security. Mess is separate: ₹42,500 or ₹62,500 a year. Many Tiruppur students prefer the hostel for a focused academic environment.",
     },
     {
       q: "Why should I choose JKKN CAS over colleges in Tiruppur?",
