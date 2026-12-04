@@ -26,6 +26,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // Admissions, Contact, Placements, Library, Gallery, IQAC
     s(`${SITE_URL}/admissions`, "monthly", 0.8),
     s(`${SITE_URL}/admissions/courses`, "monthly", 0.85),
+    // Fee table for every programme (2026-12-05): it was in no sitemap, so Google and AI crawlers
+    // had to find the page through links alone.
+    s(`${SITE_URL}/fee-structure`, "monthly", 0.8),
     // The proposed TFD (AI) admission page is noindex until approval (GL6-379), so it is not listed.
     ...getAllAdmissionSlugs()
       .filter((slug) => !["bsc-textile-fashion-designing-ai-self-finance", "bsc-visual-communication-ai-self-finance", "bcom-ai-self-finance"].includes(slug))
