@@ -284,7 +284,7 @@ export default function CoimbatorePage() {
             {[
               { value: "320", label: "GOVT-AIDED UG SEATS" },
               { value: "112km", label: "FROM COIMBATORE" },
-              { value: "4", label: "PROGRAMMES" },
+              { value: "32", label: "PROGRAMMES" },
             ].map((stat) => (
               <div
                 key={stat.label}

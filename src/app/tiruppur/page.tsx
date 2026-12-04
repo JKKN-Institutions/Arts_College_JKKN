@@ -220,7 +220,7 @@ export default function TiruppurPage() {
             {[
               { value: "320", label: "GOVT-AIDED UG SEATS" },
               { value: "64km", label: "FROM TIRUPPUR" },
-              { value: "4", label: "PROGRAMMES" },
+              { value: "32", label: "PROGRAMMES" },
             ].map((stat) => (
               <div
                 key={stat.label}

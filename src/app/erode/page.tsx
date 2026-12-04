@@ -247,7 +247,7 @@ export default function ErodePage() {
             {[
               { value: "320", label: "GOVT-AIDED UG SEATS" },
               { value: "18km", label: "FROM ERODE" },
-              { value: "4", label: "PROGRAMMES" },
+              { value: "32", label: "PROGRAMMES" },
             ].map((stat) => (
               <div
                 key={stat.label}
