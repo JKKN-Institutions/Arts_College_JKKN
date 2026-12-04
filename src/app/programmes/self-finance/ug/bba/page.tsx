@@ -260,7 +260,8 @@ export default function BBAPage() {
                     </span>
                   </h2>
                   <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                    Requirements and pathways to join our BBA programme
+                    Requirements for joining our BBA programme, as set by the{' '}
+                    <a href="https://www.periyaruniversity.ac.in/Documents/2026/CDC/ug.pdf" target="_blank" rel="noopener noreferrer" className="text-brand-green underline">Periyar University eligibility list for 2026-27</a>
                   </p>
                 </div>
               </RevealSection>
@@ -270,12 +271,12 @@ export default function BBAPage() {
                   {
                     icon: <GraduationCap className="w-8 h-8 text-white" />,
                     title: 'Academic Qualification',
-                    items: ['Higher Secondary (10+2) from any recognized board in any stream', 'Students from Science, Commerce, or Arts are eligible', 'Equivalent qualifications recognized by UGC']
+                    items: ['Pass in the Higher Secondary (+2) examination', 'Students from Science, Commerce or Arts are eligible', 'Preference is given to the Commerce and Accountancy streams']
                   },
                   {
                     icon: <FileText className="w-8 h-8 text-white" />,
                     title: 'Minimum Marks',
-                    items: ['General Category: 50% aggregate', 'OBC Category: 45% aggregate', 'SC/ST Category: 40% aggregate', 'Differently Abled: 40% aggregate']
+                    items: ['No minimum percentage in the regulation', 'Merit-based admission; reservation as per Tamil Nadu Government norms']
                   },
                   {
                     icon: <FileText className="w-8 h-8 text-white" />,

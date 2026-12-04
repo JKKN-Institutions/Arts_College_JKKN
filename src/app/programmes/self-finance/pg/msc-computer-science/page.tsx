@@ -204,7 +204,8 @@ export default function MScComputerSciencePage() {
                   </span>
                 </h2>
                 <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                  Requirements for joining the M.Sc Computer Science programme
+                  Requirements for joining the M.Sc Computer Science programme, as set by the{' '}
+                  <a href="https://www.periyaruniversity.ac.in/Documents/2026/CDC/pg.pdf" target="_blank" rel="noopener noreferrer" className="text-brand-green underline">Periyar University eligibility list for 2026-27</a>
                 </p>
               </div>
             </RevealSection>
@@ -214,7 +215,7 @@ export default function MScComputerSciencePage() {
                 {
                   icon: <GraduationCap className="w-8 h-8 text-white" />,
                   title: 'Educational Qualification',
-                  items: ['B.Sc Computer Science', 'Bachelor of Computer Applications (BCA)', 'B.Sc Information Technology', 'B.E/B.Tech in CS/IT or equivalent', 'Minimum 50% aggregate marks']
+                  items: ['B.Sc Computer Science, BCA, B.Sc Computer Technology, Information Science or Information Technology', 'B.Sc Data Analytics, Data Science, CS (AI & ML), CS (AI & DS), Cyber Security, Internet of Things or Digital and Cyber Forensic Science', 'Or a degree of another university accepted by the Periyar University Syndicate as equivalent', 'No minimum percentage in the regulation']
                 },
                 {
                   icon: <FileText className="w-8 h-8 text-white" />,
@@ -667,7 +668,7 @@ export default function MScComputerSciencePage() {
               {[
                 { question: 'What is the duration of the M.Sc Computer Science programme?', answer: 'The M.Sc Computer Science programme is a 2-year full-time postgraduate degree comprising four semesters with practical laboratory sessions, project work, and industry internship. Each academic year consists of two semesters, with comprehensive examinations conducted at the end of each semester. The programme follows a credit-based system with continuous assessment and semester-end evaluations.' },
                 { question: 'What are the career opportunities after M.Sc Computer Science?', answer: 'Graduates can pursue diverse careers as Software Developers, Data Scientists, Machine Learning Engineers, Cloud Architects, Cybersecurity Analysts, AI Researchers, Database Administrators, System Architects, and DevOps Engineers. Additionally, graduates can pursue Ph.D. programmes at prestigious institutions, work in research organizations, or join academia as faculty members.' },
-                { question: 'What is the eligibility criteria for M.Sc Computer Science admission?', answer: 'Candidates must have completed Bachelor\'s degree (B.Sc Computer Science, BCA, B.Sc IT, B.E/B.Tech in CS/IT, or equivalent) from a recognized university with minimum 50% aggregate marks. Basic knowledge of programming, mathematics, and computer science fundamentals is required. Some institutions may conduct entrance tests or interviews for admission.' },
+                { question: 'What is the eligibility criteria for M.Sc Computer Science admission?', answer: 'Periyar University\'s 2026-27 eligibility for M.Sc Computer Science is a pass in B.Sc Computer Science, BCA, B.Sc Computer Technology, Information Science, Information Technology, Data Analytics, Data Science, CS (AI & ML), CS (AI & DS), Cyber Security, Internet of Things or Digital and Cyber Forensic Science, or an equivalent degree accepted by the University Syndicate. The list sets no minimum percentage.' },
                 { question: 'What is the fee structure for M.Sc Computer Science?', answer: 'The annual fee for M.Sc Computer Science is ₹25,000 under Management Quota (MQ). Government Quota (GQ) fees are As Per Government Norm. Scholarships are available for meritorious students and those from economically weaker sections. Government scholarships and educational loans are also facilitated through the institution.' },
                 { question: 'Does the programme include practical projects and internships?', answer: 'Yes, the programme includes extensive practical components including laboratory sessions in every semester, mini-projects, a major dissertation project, and a mandatory industry internship. Learners work on real-world projects involving AI/ML, data science, cloud computing, and software development. The department maintains partnerships with leading tech companies for internship placements.' },
                 { question: 'What specializations are available in the M.Sc Computer Science programme?', answer: 'The programme offers elective courses allowing specialization in areas including Artificial Intelligence & Machine Learning, Data Science & Big Data Analytics, Cloud Computing & DevOps, Cybersecurity & Information Security, Internet of Things (IoT), Blockchain Technology, Natural Language Processing, and Computer Vision. Learners can choose electives based on their career interests.' },

@@ -403,7 +403,8 @@ export default function BCAPage() {
                   </span>
                 </h2>
                 <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                  Requirements for joining the BCA programme
+                  Requirements for joining the BCA programme, as set by the{' '}
+                  <a href="https://www.periyaruniversity.ac.in/Documents/2026/CDC/ug.pdf" target="_blank" rel="noopener noreferrer" className="text-brand-green underline">Periyar University eligibility list for 2026-27</a>
                 </p>
               </div>
             </RevealSection>
@@ -413,12 +414,12 @@ export default function BCAPage() {
                 {
                   icon: <GraduationCap className="w-8 h-8 text-white" />,
                   title: 'Academic Qualification',
-                  items: ['Higher Secondary (10+2) from recognized board', 'Science/Commerce/Arts stream eligible', 'Minimum 50% aggregate marks', '45% for reserved categories']
+                  items: ['Pass in the Higher Secondary (+2) examination', 'Mathematics as one of the +2 subjects, or Computer Science, Computer Applications, Information Technology, Computer Technology, Business Mathematics or Statistics', 'No minimum percentage in the regulation', 'Merit-based admission; reservation as per Tamil Nadu Government norms']
                 },
                 {
                   icon: <FileText className="w-8 h-8 text-white" />,
                   title: 'Accepted Streams',
-                  items: ['Science (PCM/PCB/CS) preferred', 'Commerce with Mathematics', 'Arts with basic computer literacy', 'Diploma holders eligible for lateral entry']
+                  items: ['Any +2 group that has Mathematics or one of the subjects above', 'Students who did not study Mathematics attend a bridge course in Mathematics of at least 15 days']
                 },
                 {
                   icon: <BookOpen className="w-8 h-8 text-white" />,

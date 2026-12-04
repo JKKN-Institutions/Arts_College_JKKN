@@ -441,7 +441,8 @@ export default function BComCAPage() {
                   </span>
                 </h2>
                 <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                  Requirements for joining the B.Com Computer Application programme
+                  Requirements for joining the B.Com Computer Application programme, as set by the{' '}
+                  <a href="https://www.periyaruniversity.ac.in/Documents/2026/CDC/ug.pdf" target="_blank" rel="noopener noreferrer" className="text-brand-green underline">Periyar University eligibility list for 2026-27</a>
                 </p>
               </div>
             </RevealSection>
@@ -451,12 +452,12 @@ export default function BComCAPage() {
                 {
                   icon: <GraduationCap className="w-8 h-8 text-white" />,
                   title: 'Academic Qualification',
-                  items: ['Higher Secondary +2 from recognized board', 'Commerce/Science/Arts stream eligible', 'Minimum 50% aggregate marks', '45% for OBC, 40% for SC/ST']
+                  items: ['Pass in the Higher Secondary (+2) examination', 'Commerce and Accountancy, or any one of Commerce, Accountancy, Mathematics, Business Mathematics, Statistics, Computer Science, Corporate Secretaryship, Information Technology, Computer Applications or Computer Technology', 'No minimum percentage in the regulation', 'Merit-based admission; reservation as per Tamil Nadu Government norms']
                 },
                 {
                   icon: <FileText className="w-8 h-8 text-white" />,
                   title: 'Accepted Streams',
-                  items: ['Commerce stream preferred', 'Science with basic mathematics', 'Arts with accounting knowledge', 'Basic computer literacy required']
+                  items: ['Commerce stream', 'Science or Arts groups that have one of the subjects above', 'Students who did not study Commerce or Accountancy attend a bridge course of at least 15 days']
                 },
                 {
                   icon: <BookOpen className="w-8 h-8 text-white" />,
