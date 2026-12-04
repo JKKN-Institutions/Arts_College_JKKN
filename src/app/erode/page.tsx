@@ -36,6 +36,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import { FEE_YEAR, mqFee } from "@/data/self-finance-fees";
 
 
 export const metadata: Metadata = {
@@ -136,6 +137,11 @@ export default function ErodePage() {
     {
       q: "How does JKKN CAS compare with other arts and science colleges in Erode district?",
       a: "JKKN CAS offers NAAC accreditation (Grade B), government-aided programmes, 32 programmes, hostel, and placement cell support to students shortlisting arts and science colleges across Erode district, from Bhavani and Gobichettipalayam to Perundurai. The campus sits at Komarapalayam, just across the Cauvery from the Erode district border.",
+    },
+    {
+      // Fees come from src/data/self-finance-fees.ts (live /fee-structure, read 2026-12-05) - never typed here.
+      q: "Which self-finance computer and commerce courses can a student from Erode join at JKKN College of Arts and Science, and what do they cost?",
+      a: `At JKKN College of Arts and Science, an Erode student can join BCA (${mqFee("self-finance/ug/bca")} a year), B.Sc Computer Science (${mqFee("self-finance/ug/bsc-computer-science")}), B.Sc Computer Science (AI and Data Science) (${mqFee("self-finance/ug/bsc-ai-ds")}), B.Sc Computer Science (Cyber Security) (${mqFee("self-finance/ug/bsc-cs-cyber-security")}), B.Com Computer Applications (${mqFee("self-finance/ug/bcom-ca")}) or BBA (${mqFee("self-finance/ug/bba")}). These are ${FEE_YEAR} management-quota fees; government-quota fees are As Per Government Norm.`,
     },
   ];
 
