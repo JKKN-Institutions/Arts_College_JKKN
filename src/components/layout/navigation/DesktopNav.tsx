@@ -615,7 +615,7 @@ export default function DesktopNav(props: DesktopNavProps) {
                                 tabIndex={0}
                                 className="block px-4 py-2 text-gray-700 hover:bg-brand-green hover:text-white transition text-sm"
                               >
-                                B.Com AI
+                                B.Com AI (proposed)
                               </Link>
                               <Link
                                 href="/programmes/self-finance/ug/bca"
@@ -671,7 +671,7 @@ export default function DesktopNav(props: DesktopNavProps) {
                                 tabIndex={0}
                                 className="block px-4 py-2 text-gray-700 hover:bg-brand-green hover:text-white transition text-sm"
                               >
-                                B.Sc Textile and Fashion Designing (AI)
+                                B.Sc Textile and Fashion Designing (AI) (proposed)
                               </Link>
                               <Link
                                 href="/programmes/self-finance/ug/bsc-visual-communication"
@@ -687,7 +687,7 @@ export default function DesktopNav(props: DesktopNavProps) {
                                 tabIndex={0}
                                 className="block px-4 py-2 text-gray-700 hover:bg-brand-green hover:text-white transition text-sm"
                               >
-                                B.Sc Visual Communication (AI)
+                                B.Sc Visual Communication (AI) (proposed)
                               </Link>
                               <Link
                                 href="/programmes/self-finance/ug/bsc-microbiology"

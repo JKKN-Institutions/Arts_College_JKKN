@@ -19,7 +19,11 @@ export function AllCoursesSchema() {
     PhD: "Master's degree in the relevant discipline with qualifying score",
   };
 
-  const courses = Object.entries(programmeMetadata).map(([path, prog]) => ({
+  // Proposed programmes (awaiting Periyar University approval) are left out: schema.org has no way to
+  // say "proposed", and a Course node next to the running ones reads as a course you can join today.
+  const courses = Object.entries(programmeMetadata)
+    .filter(([, prog]) => !prog.proposed)
+    .map(([path, prog]) => ({
     "@type": "Course",
     // Same @id scheme as CourseSchema, so the homepage listing and the
     // programme's own page describe ONE course, not two.

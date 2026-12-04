@@ -237,7 +237,7 @@ export function getNavigationGroups(pathname: string): BottomNavGroup[] {
                 },
                 {
                   id: 'self-finance-ug-bcom-ai',
-                  label: 'B.Com AI',
+                  label: 'B.Com AI (proposed)',
                   icon: GraduationCap,
                   href: '/programmes/self-finance/ug/bcom-ai',
                   active: pathname === '/programmes/self-finance/ug/bcom-ai'

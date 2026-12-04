@@ -25,6 +25,8 @@ export type ArtsProgramme = { id: string; label: string }
 // draft. Confirm with the CRM admin before this goes live — M.Com alone is 3,135
 // impressions over 90 days, 54% of all programme-query demand on this site, so
 // getting COMMERCE wrong misfiles the largest segment we have.
+// The three "(AI)" programmes are proposed - awaiting Periyar University approval - so their labels
+// say "(proposed)" (2026-12-05). GA4's "program" value for them changes with the label.
 export const ARTS_PROGRAMMES: ReadonlyArray<ArtsProgramme> = [
   { id: 'f0f0b814-5e8c-41db-900b-a6fa1e9e5bd6', label: 'BCA — Bachelor of Computer Applications' },
   { id: '4b530214-20be-472b-9bbf-93d18c37063f', label: 'BBA — Bachelor of Business Administration' },
@@ -36,9 +38,9 @@ export const ARTS_PROGRAMMES: ReadonlyArray<ArtsProgramme> = [
   { id: '02e487e8-18fd-4f10-b267-3ae258dd9102', label: 'B.Sc Physics' },
   { id: '0d37fe49-31eb-4735-a48f-0ccf31d0e784', label: 'B.Sc Textile & Fashion Designing' },
   { id: '57f4bbab-a828-4075-90e1-bf05f3d9d912', label: 'B.Sc Visual Communication' },
-  { id: '17a7bbe7-de09-496c-bb67-2136b3969820', label: 'Textile & Fashion Designing (AI)' },
-  { id: '2cae5d16-b7fb-4914-8ea8-d6abd2b852a4', label: 'Visual Communication (AI)' },
-  { id: 'c93ab236-dfa4-45ad-92b9-a53159fd8868', label: 'B.Com (AI)' },
+  { id: '17a7bbe7-de09-496c-bb67-2136b3969820', label: 'Textile & Fashion Designing (AI) (proposed)' },
+  { id: '2cae5d16-b7fb-4914-8ea8-d6abd2b852a4', label: 'Visual Communication (AI) (proposed)' },
+  { id: 'c93ab236-dfa4-45ad-92b9-a53159fd8868', label: 'B.Com (AI) (proposed)' },
   { id: '8c6b4cf9-a5b8-42b1-9a43-b6417dc6fe21', label: 'B.Com Computer Application' },
   { id: 'e1478844-5b9e-4ec7-82fb-e721043020eb', label: 'B.A. English' },
   { id: '82f62c0c-e4da-4be7-a703-c8cf7b8b3b39', label: 'Clinical and Lab Technology' },

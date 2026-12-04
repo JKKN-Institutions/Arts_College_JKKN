@@ -182,6 +182,7 @@ export default function CoursewiseAdmissionsIndexPage() {
                     >
                       <h3 className="text-base font-bold text-gray-900 group-hover:text-[#0b6d41] transition mb-1.5">
                         {info.name}
+                        {info.proposed ? " (proposed)" : null}
                       </h3>
                       <p className="text-sm text-gray-600 line-clamp-2 mb-3">
                         {info.fullName}
