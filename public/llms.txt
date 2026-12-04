@@ -2,7 +2,7 @@
 
 > Autonomous college (2024-25 to 2028-29) affiliated to Periyar University, Salem, accredited by NAAC with Grade B (CGPA 2.37), offering 32 UG, PG and PhD programmes (3 more proposed) in Arts, Science and Commerce. Located on NH-544, Komarapalayam, Namakkal district, near Erode, Tamil Nadu 638183, India.
 
-<!-- version: 2026-11-21 -->
+<!-- version: 2026-12-05 -->
 <!-- canonical: https://cas.jkkn.ac.in/ -->
 <!-- full reference: https://cas.jkkn.ac.in/llms-full.txt -->
 
@@ -69,6 +69,33 @@ JKKN College of Arts and Science (CAS JKKN) is an autonomous college established
 - Ph.D. Chemistry
 - Ph.D. Tamil
 - Ph.D. Zoology
+
+## Fees 2026-27 (Self-Finance)
+
+Annual tuition fee, management quota (MQ), as published on the [fee structure page](https://cas.jkkn.ac.in/fee-structure) (read 2026-12-05). Government quota (GQ) fees are As Per Government Norm.
+
+| Programme | MQ fee a year |
+|---|---|
+| B.A. English | Rs 24,500 |
+| B.Sc. Computer Science | Rs 34,000 |
+| B.Sc. Comp. Sci. (AI & DS) | Rs 34,000 |
+| B.Sc. Comp. Sci. (Cyber Security) | Rs 32,000 |
+| B.Sc. Microbiology | Rs 34,000 |
+| B.Sc. Clinical Lab Technology | Rs 32,000 |
+| B.Sc. Mathematics | Rs 26,000 |
+| B.Sc. Physics | Rs 25,000 |
+| B.Com (CA) | Rs 34,000 |
+| B.C.A. | Rs 33,000 |
+| B.B.A. | Rs 25,500 |
+| B.Sc. Textile and Fashion Designing | Rs 32,000 |
+| B.Sc. Visual Communication | Rs 32,000 |
+| M.A. English | Rs 20,000 |
+| M.Com | Rs 24,000 |
+| M.Sc. Computer Science | Rs 25,000 |
+| M.Sc. Computer Science (Data Analytics) | Rs 21,000 |
+| M.Sc. Mathematics | Rs 20,000 |
+
+The fee page also lists three proposed programmes (B.Com (AI), B.Sc. Textile and Fashion Designing (AI), B.Sc. Visual Communication (AI)); they await Periyar University approval and their fees apply only after approval.
 
 ## City Guides (which towns the college serves)
 
