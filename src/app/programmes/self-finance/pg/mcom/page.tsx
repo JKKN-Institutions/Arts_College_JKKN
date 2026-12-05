@@ -218,7 +218,7 @@ export default function MComPage() {
     },
     {
       question: "Who is eligible for M.Com admission?",
-      answer: "Candidates with a Bachelor's degree in Commerce (B.Com), Business Administration (BBA), Business Management (BBM), or equivalent from a recognized university are eligible. The minimum aggregate marks requirement is typically 50% (45% for reserved categories). Learners with B.Com (CA), B.Com (Honours), or related degrees are also eligible."
+      answer: "Periyar University's 2026-27 eligibility for M.Com is a pass in B.Com, B.Com (CA), B.Com (Accounting & Finance), B.Com (Banking & Insurance), B.Com (Corporate Secretaryship), B.Com (Financial Marketing Analytics), B.Com (Artificial Intelligence), BBA, BBM, BCS or another degree on the University's list. BCA is not on the M.Com list. The list sets no minimum percentage."
     },
     {
       question: "What career opportunities are available after M.Com?",
@@ -374,7 +374,8 @@ export default function MComPage() {
                   </span>
                 </h2>
                 <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                  Requirements for joining the M.Com postgraduate programme
+                  Requirements for joining the M.Com postgraduate programme, as set by the{' '}
+                  <a href="https://www.periyaruniversity.ac.in/Documents/2026/CDC/pg.pdf" target="_blank" rel="noopener noreferrer" className="text-brand-green underline">Periyar University eligibility list for 2026-27</a>
                 </p>
               </div>
             </RevealSection>
@@ -384,7 +385,7 @@ export default function MComPage() {
                 {
                   icon: <GraduationCap className="w-8 h-8 text-white" />,
                   title: 'Academic Qualification',
-                  items: ["Bachelor's Degree from recognized university", 'B.Com / BBA / BBM / B.Com (CA)', 'Minimum 50% aggregate marks', '45% for reserved categories']
+                  items: ['B.Com, B.Com (CA), B.Com (Accounting & Finance), B.Com (Banking & Insurance), B.Com (Corporate Secretaryship), B.Com (Financial Marketing Analytics) or B.Com (Artificial Intelligence)', 'BBA, BBM, BCS or another degree on the Periyar University list', 'BCA is not on the M.Com list', 'No minimum percentage in the regulation']
                 },
                 {
                   icon: <FileText className="w-8 h-8 text-white" />,

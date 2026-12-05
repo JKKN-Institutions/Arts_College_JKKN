@@ -206,7 +206,8 @@ export default function MAEnglishPage() {
                   </span>
                 </h2>
                 <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                  Requirements for joining the MA English postgraduate programme
+                  Requirements for joining the MA English postgraduate programme, as set by the{' '}
+                  <a href="https://www.periyaruniversity.ac.in/Documents/2026/CDC/pg.pdf" target="_blank" rel="noopener noreferrer" className="text-brand-green underline">Periyar University eligibility list for 2026-27</a>
                 </p>
               </div>
             </RevealSection>
@@ -216,12 +217,12 @@ export default function MAEnglishPage() {
                 {
                   icon: <GraduationCap className="w-8 h-8 text-white" />,
                   title: 'Academic Qualification',
-                  items: ['Bachelor\'s degree from recognized university', 'English as major/ancillary subject', 'Minimum 55% aggregate marks', '50% for reserved categories']
+                  items: ['A pass in a Bachelor\'s degree', 'English as the main subject or as the Part II language', 'No minimum percentage in the regulation']
                 },
                 {
                   icon: <FileText className="w-8 h-8 text-white" />,
                   title: 'Accepted Qualifications',
-                  items: ['BA English (Honours/Major)', 'BA with English Ancillary', 'BA Literature / Language Studies', 'B.Ed. with English specialization']
+                  items: ['B.A. English', 'B.Lit.', 'Any other degree with English as the Part II language']
                 },
                 {
                   icon: <BookOpen className="w-8 h-8 text-white" />,

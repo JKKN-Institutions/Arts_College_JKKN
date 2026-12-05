@@ -205,7 +205,8 @@ export default function MScMathematicsPage() {
                   </span>
                 </h2>
                 <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                  Requirements for joining the M.Sc Mathematics programme
+                  Requirements for joining the M.Sc Mathematics programme, as set by the{' '}
+                  <a href="https://www.periyaruniversity.ac.in/Documents/2026/CDC/pg.pdf" target="_blank" rel="noopener noreferrer" className="text-brand-green underline">Periyar University eligibility list for 2026-27</a>
                 </p>
               </div>
             </RevealSection>
@@ -215,12 +216,12 @@ export default function MScMathematicsPage() {
                 {
                   icon: <GraduationCap className="w-8 h-8 text-white" />,
                   title: 'Academic Qualification',
-                  items: ['Bachelor\'s Degree (B.Sc) in Mathematics', 'B.Sc with Mathematics as major subject', 'Equivalent degree recognized by UGC', 'B.A/B.Sc with Statistics/Computer Science (with Mathematics papers)']
+                  items: ['B.Sc Mathematics or B.Sc Mathematics (Computer Applications)', 'B.Sc B.Ed Mathematics (integrated programme)', 'Or a degree of another university accepted by the Periyar University Syndicate as equivalent']
                 },
                 {
                   icon: <Award className="w-8 h-8 text-white" />,
                   title: 'Minimum Marks Requirement',
-                  items: ['50% aggregate in qualifying degree (General)', '45% aggregate for SC/ST/OBC candidates', 'Relaxation as per government norms', 'Preference for candidates with research aptitude']
+                  items: ['No minimum percentage in the regulation', 'Community reservation as per Tamil Nadu Government norms']
                 },
                 {
                   icon: <FileText className="w-8 h-8 text-white" />,
@@ -678,7 +679,7 @@ export default function MScMathematicsPage() {
               {[
                 { question: 'What is the duration and structure of the M.Sc Mathematics programme?', answer: 'The M.Sc Mathematics programme is a 2-year full-time postgraduate degree comprising four semesters. The curriculum includes core courses in advanced mathematics, elective specializations, practical laboratory sessions, seminars, and a mandatory dissertation project in the final semester.' },
                 { question: 'What are the career opportunities after M.Sc Mathematics?', answer: 'M.Sc Mathematics graduates have diverse career options including academic positions in colleges and universities, research scientist roles in premier institutions (TIFR, ISI, IISC), data scientist positions in technology companies, quantitative analyst roles in banking and finance, actuarial careers in insurance, software development, cryptography, government services through UPSC/SSC, and further research through PhD programmes.' },
-                { question: 'What is the eligibility criteria for M.Sc Mathematics admission?', answer: 'Candidates must have completed Bachelor\'s Degree (B.Sc) in Mathematics or equivalent from a recognized university with minimum 50% aggregate marks for general category. Relaxation in marks as per government norms for reserved categories. Students with Mathematics as a major subject in their undergraduate degree are eligible to apply.' },
+                { question: 'What is the eligibility criteria for M.Sc Mathematics admission?', answer: 'Periyar University\'s 2026-27 eligibility for M.Sc Mathematics is a pass in B.Sc Mathematics, B.Sc Mathematics (Computer Applications) or B.Sc B.Ed Mathematics (integrated programme), or an equivalent degree of another university accepted by the University Syndicate. The list sets no minimum percentage.' },
                 { question: 'Does the programme offer specialization options?', answer: 'The programme offers elective courses allowing specialization in areas such as Pure Mathematics (Algebra, Analysis, Topology), Applied Mathematics (Differential Equations, Mathematical Modeling), Computational Mathematics (Numerical Methods, Algorithms), Discrete Mathematics (Graph Theory, Combinatorics), and emerging fields like Financial Mathematics, Cryptography, and Data Science.' },
                 { question: 'Does M.Sc Mathematics prepare for competitive examinations?', answer: 'Yes, the curriculum is designed to prepare Learners for competitive examinations including NET/SET, GATE, UPSC, and other government services. Special coaching and guidance are provided for these examinations. Many of our alumni have successfully cleared these examinations and secured prestigious positions.' },
                 { question: 'What decides the salary for M.Sc Mathematics graduates?', answer: 'Pay depends on the sector, the role and further qualifications. Data science, quantitative finance and software development, academic posts with NET qualification and government services are common paths, and pay rises with experience.' },
