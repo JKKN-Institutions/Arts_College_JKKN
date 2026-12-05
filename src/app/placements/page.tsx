@@ -81,7 +81,7 @@ const placementFAQs = [
   {
     question: "What is the highest and average salary package offered?",
     answer:
-      "Package figures are published by the Placement Cell for each batch. Contact the Placement Cell at +91 93458 55001 for the latest batch-wise salary data.",
+      "The college does not publish highest or average package figures. Contact the Placement Cell at +91 93458 55001 for the salary details of a particular batch.",
   },
   {
     question: "Does JKKN College provide placement training?",
