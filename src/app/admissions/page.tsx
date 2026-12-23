@@ -17,15 +17,16 @@ import {
 import { FAQSchema } from "@/components/seo/FAQSchema";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
 import TopEnquiryCard from "@/components/lead/TopEnquiryCard";
+import { NEXT_YEAR_FEE_NOTE } from "@/data/self-finance-fees";
 
 export const metadata: Metadata = {
-  title: "Admissions 2026 — Apply Now",
+  title: "Admissions 2027-28 — Apply Now",
   description:
     "Apply to JKKN College of Arts and Science (Autonomous). 32 UG, PG & PhD programmes. Admission process, eligibility, documents & dates. Near Erode, TN.",
   keywords: [
     "JKKN College admission",
     "arts and science college admission near Erode",
-    "CAS JKKN admission 2026",
+    "CAS JKKN admission 2027",
     "college admission Namakkal",
     "Periyar University affiliated admission",
   ],
@@ -33,7 +34,7 @@ export const metadata: Metadata = {
     canonical: "https://cas.jkkn.ac.in/admissions",
   },
   openGraph: {
-    title: "Admissions 2026 — Apply Now | JKKN Arts & Science",
+    title: "Admissions 2027-28 — Apply Now | JKKN Arts & Science",
     description:
       "Apply to JKKN College of Arts and Science (Autonomous). 32 programmes, step-by-step process, eligibility and documents.",
     url: "https://cas.jkkn.ac.in/admissions",
@@ -460,6 +461,7 @@ export default function AdmissionsPage() {
                 Annual tuition fees for self-finance programmes at JKKN College
                 of Arts and Science
               </p>
+              <p className="mt-2 text-base text-gray-600">{NEXT_YEAR_FEE_NOTE}</p>
             </div>
 
             <div className="space-y-8">

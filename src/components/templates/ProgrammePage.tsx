@@ -544,7 +544,7 @@ function AdmissionSection({
                 'bg-brand-green hover:bg-brand-green/90 text-white shadow-xl hover:shadow-2xl hover:-translate-y-1'
               )}
             >
-              Apply Now for 2026-27
+              Enquire for 2027-28
               <ArrowRight className="w-5 h-5 ml-2" />
             </a>
           </div>

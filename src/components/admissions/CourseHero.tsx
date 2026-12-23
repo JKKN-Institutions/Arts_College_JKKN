@@ -51,7 +51,7 @@ export function CourseHero({ programme }: CourseHeroProps) {
           </div>
 
           <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-[#0b6d41] mb-4 leading-tight">
-            {programme.fullName} Admission 2026-27
+            {programme.fullName} Admission 2027-28
           </h1>
 
           <p className="text-lg md:text-xl text-gray-700 mb-8 leading-relaxed">

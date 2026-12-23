@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   // 49 chars — within 60 limit
 
   description:
-    "JKKN CAS — NAAC accredited (B) arts and science college ~8 km from Bhavani across the Cauvery bridge. 32 programmes, placement cell support. Admissions 2026–27.",
+    "JKKN CAS — NAAC accredited (B) arts and science college ~8 km from Bhavani across the Cauvery bridge. 32 programmes, placement cell support. Admissions 2027–28.",
   // ~151 chars — within 155 limit
 
   keywords: [
@@ -115,7 +115,7 @@ export default function BhavaniPage() {
     },
     {
       q: "How can I apply for admission at JKKN CAS?",
-      a: "Applications for JKKN CAS are submitted online at jkkn.ai/apply/jkkn-admission-2026 or in person at the campus admission office. Admissions for 2026–27 are currently open. Call +91 9345855001 for guidance on the application process.",
+      a: "Applications for JKKN CAS are submitted online at jkkn.ai/apply/jkkn-admission-2026 or in person at the campus admission office. Enquiries for 2027–28 are open. Call +91 9345855001 for guidance on the application process.",
     },
     {
       q: "Is JKKN College of Arts and Science accredited?",
@@ -263,7 +263,7 @@ export default function BhavaniPage() {
               rel="noopener noreferrer"
               className="bg-[#7cb983] hover:bg-[#6ba872] text-white font-semibold px-8 py-3 rounded-full text-base transition-colors w-full sm:w-auto text-center"
             >
-              Apply Now — 2026-27
+              Enquire for 2027-28
             </a>
             <a
               href="tel:+919345855001"

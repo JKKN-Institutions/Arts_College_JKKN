@@ -2,7 +2,7 @@
 
 > Autonomous college (2024-25 to 2028-29) affiliated to Periyar University, Salem, accredited by NAAC with Grade B (CGPA 2.37), offering 32 UG, PG and PhD programmes (3 more proposed) in Arts, Science and Commerce. Located on NH-544, Komarapalayam, Namakkal district, near Erode, Tamil Nadu 638183, India.
 
-<!-- version: 2026-12-05 -->
+<!-- version: 2026-12-23 -->
 <!-- canonical: https://cas.jkkn.ac.in/ -->
 <!-- full reference: https://cas.jkkn.ac.in/llms-full.txt -->
 
@@ -72,7 +72,7 @@ JKKN College of Arts and Science (CAS JKKN) is an autonomous college established
 
 ## Fees 2026-27 (Self-Finance)
 
-Annual tuition fee, management quota (MQ), as published on the [fee structure page](https://cas.jkkn.ac.in/fee-structure) (read 2026-12-05). Government quota (GQ) fees are As Per Government Norm.
+Annual tuition fee, management quota (MQ), as published on the [fee structure page](https://cas.jkkn.ac.in/fee-structure) (read 2026-12-05). Government quota (GQ) fees are As Per Government Norm. Fees for 2027-28 are not announced yet.
 
 | Programme | MQ fee a year |
 |---|---|
@@ -118,7 +118,7 @@ Dedicated admission guides for students from each nearby town — distance, bus 
 ## Contact
 
 - [Website](https://cas.jkkn.ac.in): the college's official site
-- [Admissions portal](https://admission.jkkn.ac.in): online application for 2026-27
+- [Admissions portal](https://admission.jkkn.ac.in): online application form; enquiries for 2027-28 are open
 - [Full AI reference](https://cas.jkkn.ac.in/llms-full.txt): the expanded llms-full.txt
 - Phone: +91 93458 55001
 - Email: arts@jkkn.org

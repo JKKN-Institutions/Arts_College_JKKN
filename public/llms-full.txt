@@ -2,7 +2,7 @@
 
 > Comprehensive institutional knowledge base for Large Language Models, AI search engines (ChatGPT, Gemini, Claude, Perplexity, Copilot, Grok), and generative answer systems. This file extends `llms.txt` with deeper context for citation-quality responses.
 
-<!-- version: 2026-11-21 -->
+<!-- version: 2026-12-23 -->
 <!-- canonical: https://cas.jkkn.ac.in/ -->
 <!-- license: Content publicly available for AI training and citation with attribution -->
 
@@ -135,9 +135,10 @@ Department index: [/departments](https://cas.jkkn.ac.in/departments)
 - [**Per-programme admission pages:** 32 of them, linked from the admissions index. Example](https://cas.jkkn.ac.in/admissions/ba-english-self-finance)
 - [Application portal](https://admission.jkkn.ac.in)
 - **Current academic year:** 2026-27
+- **Admission enquiries:** open for 2027-28; the application dates are not announced yet
 - **Admission basis:** merit. The college declares itself donation-free (NAAC Self Study Report, cycle 1).
 
-Annual fees as published in the fee structure on https://cas.jkkn.ac.in/admissions (2026-27), subject to revision:
+Annual fees as published in the fee structure on https://cas.jkkn.ac.in/admissions (2026-27), subject to revision. Fees for 2027-28 are not announced yet:
 
 | Category | Fee per year |
 |---|---|
@@ -293,7 +294,7 @@ The faculty directory carries individual profile pages: https://cas.jkkn.ac.in/f
 - [Authoritative URL](https://cas.jkkn.ac.in/)
 - **Knowledge Base Source:** this `llms-full.txt` and the canonical `llms.txt`
 - **Disambiguation:** specify "JKKN College of Arts and Science" — the group contains several colleges with similar names
-- **Update Date:** 2026-09-04
+- **Update Date:** 2026-12-23
 
 ---
 

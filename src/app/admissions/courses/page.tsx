@@ -11,7 +11,7 @@ import { siteConfig } from "@/lib/site-config";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Course-wise Admissions 2026-27 | JKKN College of Arts & Science",
+  title: "Course-wise Admissions 2027-28 | JKKN College of Arts & Science",
   description:
     "Browse course-wise admission pages for all UG, PG and PhD programmes at JKKN College of Arts and Science (Autonomous). Eligibility, fees, seats and apply now — near Erode, Tamil Nadu.",
   keywords: [
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "Course-wise Admissions 2026-27 | JKKN College of Arts & Science",
+      "Course-wise Admissions 2027-28 | JKKN College of Arts & Science",
     description:
       "Browse course-wise admission pages for all UG, PG and PhD programmes at JKKN College of Arts and Science.",
     url: `https://${siteConfig.domain}/admissions/courses`,
@@ -131,7 +131,7 @@ export default function CoursewiseAdmissionsIndexPage() {
         <section className="bg-[#0b6d41] py-14 md:py-20 px-4">
           <div className="max-w-6xl mx-auto text-center">
             <p className="text-[#ffde59] text-sm font-semibold uppercase tracking-widest mb-3">
-              Admissions 2026-27
+              Admissions 2027-28
             </p>
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4">
               Course-wise Admissions

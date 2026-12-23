@@ -104,7 +104,7 @@ export default function TiruppurPage() {
     },
     {
       q: "How can I apply for admission at JKKN CAS?",
-      a: "You can apply online through the official website at https://cas.jkkn.ac.in/ or visit the campus directly. Admissions for 2026-27 are currently open. Contact the admission office for guidance.",
+      a: "You can apply online through the official website at https://cas.jkkn.ac.in/ or visit the campus directly. Enquiries for 2027-28 are open. Contact the admission office for guidance.",
     },
     {
       q: "Is there a direct bus from Tiruppur to JKKN CAS?",
@@ -244,7 +244,7 @@ export default function TiruppurPage() {
               rel="noopener noreferrer"
               className="bg-[#7cb983] hover:bg-[#6ba872] text-white font-semibold px-8 py-3 rounded-full text-base transition-colors w-full sm:w-auto text-center"
             >
-              Apply Now — 2026-27
+              Enquire for 2027-28
             </a>
             <a
               href="tel:+919345855001"

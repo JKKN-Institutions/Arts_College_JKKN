@@ -42,7 +42,7 @@ import {
 export const metadata: Metadata = {
   title: "Best Arts and Science College Near Salem | JKKN CAS",
   description:
-    "JKKN CAS — arts and science college reachable from Salem (~57 km via NH-544). NAAC accredited (B), BCA, BBA, B.Com, B.Sc. Admissions 2026-27.",
+    "JKKN CAS — arts and science college reachable from Salem (~57 km via NH-544). NAAC accredited (B), BCA, BBA, B.Com, B.Sc. Admissions 2027-28.",
   keywords: [
     "arts and science college near Salem",
     "best college near Salem",
@@ -105,7 +105,7 @@ export default function SalemPage() {
     },
     {
       q: "How can I apply for admission at JKKN CAS?",
-      a: "You can apply online through the official website at https://cas.jkkn.ac.in/ or visit the campus directly. Admissions for 2026-27 are currently open. Contact the admission office for guidance.",
+      a: "You can apply online through the official website at https://cas.jkkn.ac.in/ or visit the campus directly. Enquiries for 2027-28 are open. Contact the admission office for guidance.",
     },
     {
       q: "Is there a direct bus from Salem to JKKN CAS?",
@@ -268,7 +268,7 @@ export default function SalemPage() {
               rel="noopener noreferrer"
               className="bg-[#7cb983] hover:bg-[#6ba872] text-white font-semibold px-8 py-3 rounded-full text-base transition-colors w-full sm:w-auto text-center"
             >
-              Apply Now — 2026-27
+              Enquire for 2027-28
             </a>
             <a
               href="tel:+919345855001"

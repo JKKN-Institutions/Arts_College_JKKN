@@ -10,6 +10,9 @@
 /** The academic year these fees are for. */
 export const FEE_YEAR = "2026-27";
 
+/** Shown under every fee table until the college announces the next fees (2026-12-23). */
+export const NEXT_YEAR_FEE_NOTE = "Fees for 2027-28 will be added here when they are announced.";
+
 export const SELF_FINANCE_FEES: Readonly<Record<string, number>> = {
   "self-finance/ug/ba-english": 24500,
   "self-finance/ug/bba": 25500,

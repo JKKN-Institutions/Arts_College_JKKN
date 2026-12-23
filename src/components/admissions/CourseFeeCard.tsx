@@ -1,4 +1,5 @@
 import { IndianRupee } from "lucide-react";
+import { NEXT_YEAR_FEE_NOTE } from "@/data/self-finance-fees";
 
 interface CourseFeeCardProps {
   programmeName: string;
@@ -32,6 +33,7 @@ export function CourseFeeCard({
             Annual tuition fee for {programmeName} at JKKN College of Arts and
             Science
           </p>
+          <p className="mt-2 text-base text-gray-600">{NEXT_YEAR_FEE_NOTE}</p>
         </div>
 
         <div className="bg-[#fbfbee] rounded-2xl border border-gray-200 overflow-hidden">

@@ -12,9 +12,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const s = (url: string, changeFrequency: "weekly" | "monthly" | "yearly", priority: number) =>
     ({ url, changeFrequency, priority });
 
+  // Admission wording moved to 2027-28 on this day.
+  const YEAR_SWITCH = "2026-12-23";
+
   const staticRoutes: MetadataRoute.Sitemap = [
     // Homepage
-    s(SITE_URL, "weekly", 1.0),
+    { ...s(SITE_URL, "weekly", 1.0), lastModified: YEAR_SWITCH },
 
     // About
     s(`${SITE_URL}/about`, "monthly", 0.7),
@@ -24,15 +27,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     s(`${SITE_URL}/about/vision-mission`, "monthly", 0.7),
 
     // Admissions, Contact, Placements, Library, Gallery, IQAC
-    s(`${SITE_URL}/admissions`, "monthly", 0.8),
-    s(`${SITE_URL}/admissions/courses`, "monthly", 0.85),
+    { ...s(`${SITE_URL}/admissions`, "monthly", 0.8), lastModified: YEAR_SWITCH },
+    { ...s(`${SITE_URL}/admissions/courses`, "monthly", 0.85), lastModified: YEAR_SWITCH },
     // Fee table for every programme (2026-12-05): it was in no sitemap, so Google and AI crawlers
     // had to find the page through links alone.
     s(`${SITE_URL}/fee-structure`, "monthly", 0.8),
     // The proposed TFD (AI) admission page is noindex until approval (GL6-379), so it is not listed.
     ...getAllAdmissionSlugs()
       .filter((slug) => !["bsc-textile-fashion-designing-ai-self-finance", "bsc-visual-communication-ai-self-finance", "bcom-ai-self-finance"].includes(slug))
-      .map((slug) => s(`${SITE_URL}/admissions/${slug}`, "monthly", 0.85)),
+      .map((slug) => ({ ...s(`${SITE_URL}/admissions/${slug}`, "monthly", 0.85), lastModified: YEAR_SWITCH })),
     s(`${SITE_URL}/contact`, "yearly", 0.6),
     s(`${SITE_URL}/placements`, "monthly", 0.8),
     s(`${SITE_URL}/library`, "monthly", 0.6),
@@ -237,19 +240,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     s(`${SITE_URL}/facilities/transport`, "yearly", 0.7),
 
     // City landing pages
-    s(`${SITE_URL}/erode`, "monthly", 0.8),
-    s(`${SITE_URL}/namakkal`, "monthly", 0.8),
-    s(`${SITE_URL}/salem`, "monthly", 0.8),
-    s(`${SITE_URL}/tiruppur`, "monthly", 0.8),
-    s(`${SITE_URL}/coimbatore`, "monthly", 0.8),
-    s(`${SITE_URL}/komarapalayam`, "monthly", 0.8),
-    s(`${SITE_URL}/tiruchengode`, "monthly", 0.8),
-    s(`${SITE_URL}/bhavani`, "monthly", 0.8),
-    s(`${SITE_URL}/sankagiri`, "monthly", 0.8),
-    s(`${SITE_URL}/pallipalayam`, "monthly", 0.8),
-    s(`${SITE_URL}/rasipuram`, "monthly", 0.8),
-    s(`${SITE_URL}/perundurai`, "monthly", 0.8),
-    s(`${SITE_URL}/gobichettipalayam`, "monthly", 0.8),
+    { ...s(`${SITE_URL}/erode`, "monthly", 0.8), lastModified: YEAR_SWITCH },
+    { ...s(`${SITE_URL}/namakkal`, "monthly", 0.8), lastModified: YEAR_SWITCH },
+    { ...s(`${SITE_URL}/salem`, "monthly", 0.8), lastModified: YEAR_SWITCH },
+    { ...s(`${SITE_URL}/tiruppur`, "monthly", 0.8), lastModified: YEAR_SWITCH },
+    { ...s(`${SITE_URL}/coimbatore`, "monthly", 0.8), lastModified: YEAR_SWITCH },
+    { ...s(`${SITE_URL}/komarapalayam`, "monthly", 0.8), lastModified: YEAR_SWITCH },
+    { ...s(`${SITE_URL}/tiruchengode`, "monthly", 0.8), lastModified: YEAR_SWITCH },
+    { ...s(`${SITE_URL}/bhavani`, "monthly", 0.8), lastModified: YEAR_SWITCH },
+    { ...s(`${SITE_URL}/sankagiri`, "monthly", 0.8), lastModified: YEAR_SWITCH },
+    { ...s(`${SITE_URL}/pallipalayam`, "monthly", 0.8), lastModified: YEAR_SWITCH },
+    { ...s(`${SITE_URL}/rasipuram`, "monthly", 0.8), lastModified: YEAR_SWITCH },
+    { ...s(`${SITE_URL}/perundurai`, "monthly", 0.8), lastModified: YEAR_SWITCH },
+    { ...s(`${SITE_URL}/gobichettipalayam`, "monthly", 0.8), lastModified: YEAR_SWITCH },
   ];
 
   // Dynamic routes from Supabase

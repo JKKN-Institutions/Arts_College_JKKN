@@ -74,8 +74,8 @@ export async function generateMetadata({
   // Checked against all 37 programmes before shipping: every resulting title is <= 60
   // characters, so the guard on the next line still holds and nothing regresses.
   const searchName = info.name.replace(/\./g, "");
-  const long = `${searchName} Admission 2026-27 | JKKN CAS`;
-  const title = long.length <= 60 ? long : `${searchName} Admission 2026-27 | JKKN`;
+  const long = `${searchName} Admission 2027-28 | JKKN CAS`;
+  const title = long.length <= 60 ? long : `${searchName} Admission 2027-28 | JKKN`;
   const description = `${info.fullName} at JKKN, Autonomous and NAAC accredited (B). ${info.duration} — eligibility, fees, seats and how to apply.`;
 
   return {
@@ -83,7 +83,7 @@ export async function generateMetadata({
     description,
     keywords: [
       ...info.keywords,
-      `${info.name} admission 2026`,
+      `${info.name} admission 2027`,
       `${info.name} apply now`,
       "admission near Erode",
       "JKKN admission Tamil Nadu",
@@ -517,7 +517,7 @@ export default async function CourseAdmissionPage({
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-white text-[#0b6d41] px-10 py-4 rounded-full text-lg font-bold hover:bg-gray-100 transition"
             >
-              Apply Now for 2026-27 <ArrowRight className="w-5 h-5" />
+              Enquire for 2027-28 <ArrowRight className="w-5 h-5" />
             </a>
           </div>
         </section>

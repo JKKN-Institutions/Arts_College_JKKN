@@ -761,7 +761,7 @@ export default function BSCTextileFashionDesigningPage() {
                   </span>
                 </h2>
                 <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-                  B.Sc Textile and Fashion Designing admission for 2026-27 is open to +2 students from any group
+                  Enquiries for B.Sc Textile and Fashion Designing admission 2027-28 are open to +2 students from any group
                 </p>
                 <div className="flex flex-wrap justify-center gap-4">
                   <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=cas.jkkn.ac.in&utm_campaign=programmes-self-finance-ug-bsc-textile-fashion-designing" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-brand-green hover:bg-brand-green/90 text-white px-8 py-4 rounded-lg font-semibold shadow-lg hover:shadow-xl transition-all hover:-translate-y-1">
@@ -774,7 +774,7 @@ export default function BSCTextileFashionDesigningPage() {
                   <BrochureWhatsAppLink className="inline-flex items-center gap-2 bg-white hover:bg-gray-50 text-brand-green border-2 border-brand-green px-8 py-4 rounded-lg font-semibold transition-all" />
                 </div>
                 <p className="text-gray-600 mt-6">
-                  <a href="/admissions/bsc-textile-fashion-designing-self-finance" className="text-brand-green underline">B.Sc Textile and Fashion Designing admission 2026-27</a>
+                  <a href="/admissions/bsc-textile-fashion-designing-self-finance" className="text-brand-green underline">B.Sc Textile and Fashion Designing admission 2027-28</a>
                   {' · '}
                   <a href="/fee-structure" className="text-brand-green underline">Fee structure</a>
                   {' · '}

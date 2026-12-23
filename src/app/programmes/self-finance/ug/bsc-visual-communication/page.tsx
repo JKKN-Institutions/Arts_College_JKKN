@@ -733,7 +733,7 @@ export default function BScVisualCommunicationPage() {
                 </span>
               </h2>
               <p className="text-lg mb-8 text-gray-600">
-                B.Sc Visual Communication admission for 2026-27 is open to +2 students from any group.
+                Enquiries for B.Sc Visual Communication admission 2027-28 are open to +2 students from any group.
               </p>
 
               <div className="flex flex-wrap justify-center gap-4 mb-8">
@@ -747,7 +747,7 @@ export default function BScVisualCommunicationPage() {
                 <BrochureWhatsAppLink className="inline-flex items-center gap-2 bg-transparent hover:bg-brand-green text-brand-green hover:text-white border-2 border-brand-green px-8 py-4 rounded-lg font-semibold transition-all" />
               </div>
               <p className="text-gray-600">
-                <a href="/admissions/bsc-visual-communication-self-finance" className="text-brand-green underline">B.Sc Visual Communication admission 2026-27</a>
+                <a href="/admissions/bsc-visual-communication-self-finance" className="text-brand-green underline">B.Sc Visual Communication admission 2027-28</a>
                 {' · '}
                 <a href="/fee-structure" className="text-brand-green underline">Fee structure</a>
                 {' · '}

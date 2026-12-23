@@ -185,7 +185,7 @@ export default function BscVisualCommunicationCollegesTamilNaduPage() {
           </ul>
           <p className="mt-4 flex flex-wrap gap-4">
             <Link href="/programmes/self-finance/ug/bsc-visual-communication" className="text-brand-green font-semibold underline">Programme details and syllabus</Link>
-            <Link href="/admissions/bsc-visual-communication-self-finance" className="text-brand-green font-semibold underline">Admission 2026-27</Link>
+            <Link href="/admissions/bsc-visual-communication-self-finance" className="text-brand-green font-semibold underline">Admission 2027-28</Link>
             <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=cas.jkkn.ac.in&utm_campaign=bsc-visual-communication-colleges-in-tamil-nadu" target="_blank" rel="noopener noreferrer" className="text-brand-green font-semibold underline">Apply online</a>
           </p>
         </section>

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { IndianRupee } from "lucide-react";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
 import TopEnquiryCard from "@/components/lead/TopEnquiryCard";
+import { NEXT_YEAR_FEE_NOTE } from "@/data/self-finance-fees";
 
 export const metadata: Metadata = {
   title: "Fee Structure 2026-27 — JKKN College of Arts and Science",
@@ -99,6 +100,7 @@ export default function FeeStructurePage() {
                 Annual tuition fees for UG and PG programmes at JKKN College of
                 Arts and Science (Autonomous), Komarapalayam.
               </p>
+              <p className="mt-3 text-base text-gray-700">{NEXT_YEAR_FEE_NOTE}</p>
             </div>
             <TopEnquiryCard sourcePage="fees-top" aidedNote />
           </div>

@@ -332,7 +332,7 @@ export const NAVIGATION_ITEMS: NavigationItem[] = [
         label: 'Admissions',
         items: [
           {
-            label: 'Admissions 2026-27',
+            label: 'Admissions 2027-28',
             href: '/admissions',
             description: 'Apply now — 32 UG, PG & PhD programmes',
           },

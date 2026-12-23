@@ -733,7 +733,7 @@ export default function BScCSCyberSecurityPage() {
                 <BrochureWhatsAppLink className="inline-flex items-center gap-2 bg-transparent hover:bg-brand-green text-brand-green hover:text-white border-2 border-brand-green px-8 py-4 rounded-lg font-semibold transition-all" />
               </div>
               <p className="text-gray-600">
-                <a href="/admissions/bsc-cs-cyber-security-self-finance" className="text-brand-green underline">B.Sc Cyber Security admission 2026-27</a>
+                <a href="/admissions/bsc-cs-cyber-security-self-finance" className="text-brand-green underline">B.Sc Cyber Security admission 2027-28</a>
                 {' · '}
                 <a href="/fee-structure" className="text-brand-green underline">Fee structure</a>
                 {' · '}

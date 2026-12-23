@@ -76,7 +76,7 @@ export default function BScVisualCommunicationAIPage() {
             <a href="/contact" className="underline font-semibold hover:text-amber-950">register your interest</a>{' '}
             and we will keep you informed. The approved{' '}
             <a href="/programmes/self-finance/ug/bsc-visual-communication" className="underline font-semibold hover:text-amber-950">B.Sc Visual Communication</a>{' '}
-            is open for 2026-27 admission.
+            is taking enquiries for 2027-28 admission.
           </p>
         </div>
       </div>

@@ -116,7 +116,7 @@ export function OrganizationSchema() {
     ],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "Academic Programmes 2026-27",
+      name: "Academic Programmes 2027-28",
       itemListElement: [
         { "@type": "OfferCatalog", name: "Undergraduate Programmes (UG)", numberOfItems: 19 },
         { "@type": "OfferCatalog", name: "Postgraduate Programmes (PG)", numberOfItems: 10 },

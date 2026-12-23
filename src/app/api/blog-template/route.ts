@@ -167,7 +167,7 @@ export async function GET() {
           // ── Sidebar CTA ──
           h2('SIDEBAR CTA CARD'),
           p('Status: OPEN'),
-          p('Heading: Admissions 2026'),
+          p('Heading: Admissions 2027-28'),
           p('Description: [Number] Seats Available at JKKN College of Arts and Science, Komarapalayam'),
           p('Phone: +91-4288-274386'),
         ],

@@ -53,6 +53,6 @@ export const bscTfdFaqs = [
   {
     question: "Is B.Sc Textile and Fashion Designing (AI) the same course?",
     answer:
-      "No. B.Sc Textile and Fashion Designing (AI) is a separate proposed programme that is awaiting university approval, and admissions to it open only after approval. B.Sc Textile and Fashion Designing on this page is the approved programme open for 2026-27 admission.",
+      "No. B.Sc Textile and Fashion Designing (AI) is a separate proposed programme that is awaiting university approval, and admissions to it open only after approval. B.Sc Textile and Fashion Designing on this page is the approved programme, and enquiries for 2027-28 admission are open.",
   },
 ];

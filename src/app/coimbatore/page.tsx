@@ -45,7 +45,7 @@ import {
 export const metadata: Metadata = {
   title: "Best Arts and Science College Near Coimbatore | JKKN CAS",
   description:
-    "JKKN CAS — 112 km from Coimbatore. NAAC accredited (B). Self-finance UG fees ₹24,500–₹34,000 a year. BCA, B.Sc CS, BBA, B.Com. placement cell support. 2026-27.",
+    "JKKN CAS — 112 km from Coimbatore. NAAC accredited (B). Self-finance UG fees 2026-27: ₹24,500–₹34,000 a year. BCA, B.Sc CS, BBA, B.Com. Admissions 2027-28.",
   keywords: [
     "arts and science college near Coimbatore",
     "best college near Coimbatore",
@@ -113,7 +113,7 @@ export default function CoimbatorePage() {
     },
     {
       q: "How can I apply for admission at JKKN CAS?",
-      a: "Apply online at cas.jkkn.ac.in or jkkn.ai/apply/jkkn-admission-2026. Admissions for 2026–27 are open. Contact the admission office at +91 9345855001 for step-by-step guidance.",
+      a: "Apply online at cas.jkkn.ac.in or jkkn.ai/apply/jkkn-admission-2026. Enquiries for 2027–28 are open. Contact the admission office at +91 9345855001 for step-by-step guidance.",
     },
     {
       q: "Is there a direct bus from Coimbatore to JKKN CAS?",
@@ -308,7 +308,7 @@ export default function CoimbatorePage() {
               rel="noopener noreferrer"
               className="bg-[#7cb983] hover:bg-[#6ba872] text-white font-semibold px-8 py-3 rounded-full text-base transition-colors w-full sm:w-auto text-center"
             >
-              Apply Now — 2026-27
+              Enquire for 2027-28
             </a>
             <a
               href="tel:+919345855001"

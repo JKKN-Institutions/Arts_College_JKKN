@@ -112,7 +112,7 @@ export default function KomarapalayamPage() {
     },
     {
       q: "How can I apply for admission at JKKN CAS Komarapalayam?",
-      a: "Applications for JKKN CAS are submitted online at jkkn.ai/apply/jkkn-admission-2026 or in person at the campus admission office on NH-544, Komarapalayam. Admissions for 2026–27 are currently open. Call +91 9345855001 for guidance on the application process.",
+      a: "Applications for JKKN CAS are submitted online at jkkn.ai/apply/jkkn-admission-2026 or in person at the campus admission office on NH-544, Komarapalayam. Enquiries for 2027–28 are open. Call +91 9345855001 for guidance on the application process.",
     },
     {
       q: "Is JKKN College of Arts and Science accredited?",
@@ -266,7 +266,7 @@ export default function KomarapalayamPage() {
               rel="noopener noreferrer"
               className="bg-[#7cb983] hover:bg-[#6ba872] text-white font-semibold px-8 py-3 rounded-full text-base transition-colors w-full sm:w-auto text-center"
             >
-              Apply Now — 2026-27
+              Enquire for 2027-28
             </a>
             <a
               href="tel:+919345855001"

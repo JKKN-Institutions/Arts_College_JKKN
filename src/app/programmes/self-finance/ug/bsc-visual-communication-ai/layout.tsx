@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     "AI design degree Erode",
     "prompt engineering UG course",
     "AI creative course JKKN",
-    "B.Sc. Visual Communication AI 2026",
+    "B.Sc. Visual Communication AI 2027",
   ],
   alternates: {
     canonical: "https://cas.jkkn.ac.in/programmes/self-finance/ug/bsc-visual-communication-ai",
@@ -36,7 +36,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     <>
       <CourseSchema
         name="Bachelor of Science in Visual Communication (AI)"
-        description="A 3-year UG programme blending visual communication fundamentals with generative AI, prompt engineering, AI-powered motion & UI/UX at JKKN College of Arts and Science, near Erode, Tamil Nadu. New programme for 2026-27."
+        description="A 3-year UG programme blending visual communication fundamentals with generative AI, prompt engineering, AI-powered motion & UI/UX at JKKN College of Arts and Science, near Erode, Tamil Nadu. Proposed programme, awaiting university approval."
         duration="P3Y"
         educationalLevel="UG"
         category="Self-Finance"

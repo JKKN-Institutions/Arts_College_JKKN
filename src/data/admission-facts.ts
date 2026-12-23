@@ -3,7 +3,7 @@
 // User's choices 2026-11-02: update the same pages (no new URLs), all 38 programmes, TN DCE course-wise seats
 // with a source label (never a total - the NIRF and DCE totals disagree), eligibility from the regulation
 // with the unsourced "50% / 45% / 40%" lines removed, 2027-28 dates "not announced yet" with a last-checked
-// day (decision DEC-04), no new FAQ, and the "2026-27" title year kept until January 2027.
+// day (decision DEC-04), no new FAQ, and the title year moved to "2027-28" on 2026-12-23 (user's choice).
 //
 // Before changing FACTS_CHECKED, open every source below again and compare.
 

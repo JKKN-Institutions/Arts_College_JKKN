@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Arts and Science College in Namakkal District | JKKN CAS",
     description:
-      "JKKN CAS, Komarapalayam, Namakkal district: autonomous, NAAC Accredited (B), Periyar University. 32 programmes. Admissions 2026-27.",
+      "JKKN CAS, Komarapalayam, Namakkal district: autonomous, NAAC Accredited (B), Periyar University. 32 programmes. Admissions 2027-28.",
     url: "https://cas.jkkn.ac.in/namakkal",
     siteName: "JKKN College of Arts and Science",
     type: "website",
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Arts and Science College in Namakkal District | JKKN CAS",
-    description: "JKKN CAS, Komarapalayam, Namakkal district: autonomous, NAAC Accredited (B), Periyar University. 32 programmes. Admissions 2026-27.",
+    description: "JKKN CAS, Komarapalayam, Namakkal district: autonomous, NAAC Accredited (B), Periyar University. 32 programmes. Admissions 2027-28.",
   },
 };
 
@@ -119,7 +119,7 @@ export default function NamakkalPage() {
     },
     {
       q: "How can I apply for admission at JKKN CAS?",
-      a: "You can apply online through the official website at https://cas.jkkn.ac.in/ or visit the campus directly. Admissions for 2026-27 are currently open. Contact the admission office for guidance.",
+      a: "You can apply online through the official website at https://cas.jkkn.ac.in/ or visit the campus directly. Enquiries for 2027-28 are open. Contact the admission office for guidance.",
     },
     {
       q: "Is there a bus from Namakkal district to JKKN CAS?",
@@ -240,7 +240,7 @@ export default function NamakkalPage() {
               rel="noopener noreferrer"
               className="bg-[#7cb983] hover:bg-[#6ba872] text-white font-semibold px-8 py-3 rounded-full text-base transition-colors w-full sm:w-auto text-center"
             >
-              Apply Now — 2026-27
+              Enquire for 2027-28
             </a>
             <a
               href="tel:+919345855001"

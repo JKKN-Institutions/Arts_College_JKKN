@@ -76,7 +76,7 @@ export default function PhysicsSFDepartmentPage() {
           <section>
             <h2 className="text-2xl md:text-3xl font-bold text-brand-green mb-4">Admission</h2>
             <p className="text-base md:text-lg text-gray-700">
-              <Link href="/admissions/bsc-physics-self-finance" className="text-brand-green underline">B.Sc Physics admission 2026-27</Link>
+              <Link href="/admissions/bsc-physics-self-finance" className="text-brand-green underline">B.Sc Physics admission 2027-28</Link>
               {' · '}
               <Link href="/fee-structure" className="text-brand-green underline">Fee structure</Link>
               {' · '}

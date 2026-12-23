@@ -407,7 +407,7 @@ export const admissionOverrides: Record<string, AdmissionOverride> = {
       {
         question: "Is B.Sc. Textile and Fashion Designing (AI) approved?",
         answer:
-          "This is a proposed programme currently awaiting official approval from the affiliating university. Admissions will open once approval is received. Register your interest via the Contact page and we will keep you informed. The approved B.Sc Textile and Fashion Designing (without AI) is open for 2026-27 admission.",
+          "This is a proposed programme currently awaiting official approval from the affiliating university. Admissions will open once approval is received. Register your interest via the Contact page and we will keep you informed. The approved B.Sc Textile and Fashion Designing (without AI) is taking enquiries for 2027-28 admission.",
       },
     ],
   },
@@ -470,13 +470,13 @@ export const admissionOverrides: Record<string, AdmissionOverride> = {
     importantDates: [
       { label: "Programme Status", date: "Proposed — awaiting university approval" },
       { label: "Register Interest", date: "Open year-round" },
-      { label: "Expected Admissions Open", date: "After approval, 2026-27 cycle" },
+      { label: "Expected Admissions Open", date: "After approval" },
     ],
     faq: [
       {
         question: "Is B.Sc. Visual Communication (AI) approved?",
         answer:
-          "This is a proposed programme currently awaiting official approval from the affiliating university. Admissions will open once approval is received. Register your interest via the Contact page and we will keep you informed. The approved B.Sc Visual Communication (without AI) is open for 2026-27 admission.",
+          "This is a proposed programme currently awaiting official approval from the affiliating university. Admissions will open once approval is received. Register your interest via the Contact page and we will keep you informed. The approved B.Sc Visual Communication (without AI) is taking enquiries for 2027-28 admission.",
       },
     ],
   },

@@ -51,6 +51,6 @@ export const bscViscomFaqs = [
   {
     question: "Is B.Sc Visual Communication (AI) the same course?",
     answer:
-      "No. B.Sc Visual Communication (AI) is a separate proposed programme that is awaiting university approval, and admissions to it open only after approval. B.Sc Visual Communication on this page is the approved programme open for 2026-27 admission.",
+      "No. B.Sc Visual Communication (AI) is a separate proposed programme that is awaiting university approval, and admissions to it open only after approval. B.Sc Visual Communication on this page is the approved programme, and enquiries for 2027-28 admission are open.",
   },
 ];

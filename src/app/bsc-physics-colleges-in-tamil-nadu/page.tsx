@@ -214,7 +214,7 @@ export default function BscPhysicsCollegesTamilNaduPage() {
           </ul>
           <p className="mt-4 flex flex-wrap gap-4">
             <Link href="/programmes/self-finance/ug/bsc-physics" className="text-brand-green font-semibold underline">Programme details and syllabus</Link>
-            <Link href="/admissions/bsc-physics-self-finance" className="text-brand-green font-semibold underline">Admission 2026-27</Link>
+            <Link href="/admissions/bsc-physics-self-finance" className="text-brand-green font-semibold underline">Admission 2027-28</Link>
             <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=cas.jkkn.ac.in&utm_campaign=bsc-physics-colleges-in-tamil-nadu" target="_blank" rel="noopener noreferrer" className="text-brand-green font-semibold underline">Apply online</a>
           </p>
         </section>
