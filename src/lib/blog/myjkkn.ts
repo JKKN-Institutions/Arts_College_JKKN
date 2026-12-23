@@ -1,6 +1,7 @@
 import 'server-only';
 import { cache } from 'react';
 import { MYJKKN_URL } from '@/lib/careers/config';
+import { withArtsAdmissionYear } from '@/lib/blog/admission-year';
 import { withoutPlacementFigures } from '@/lib/blog/placement-figures-override';
 
 /**
@@ -83,7 +84,8 @@ export interface SiteComment {
 
 function toSitePost(p: ApiPost): SitePost {
   const when = p.published_at ?? p.updated_at;
-  return {
+  // Admission wording moved to 2027-28 (user's choice 2026-12-23); runs after the placement rules.
+  return withArtsAdmissionYear({
     id: p.id,
     title: p.title,
     slug: p.slug,
@@ -101,7 +103,7 @@ function toSitePost(p: ApiPost): SitePost {
     sections: null,
     allow_comments: p.allow_comments,
     seo: p.seo,
-  };
+  });
 }
 
 const cached = { next: { revalidate: REVALIDATE_SECONDS, tags: [BLOG_TAG] } };
