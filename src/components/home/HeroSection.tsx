@@ -2,10 +2,11 @@ import { BookOpen, Sparkles, ArrowRight } from 'lucide-react';
 import Image from 'next/image';
 import EnquiryButton from '@/components/lead/EnquiryButton';
 import ArtsEnquiryForm from '@/components/lead/ArtsEnquiryForm';
+import HomeCoursePicker from '@/components/home/HomeCoursePicker';
 
 export default function HeroSection() {
   return (
-    <section className="relative bg-gradient-to-br from-brand-green via-[#0a5d39] to-[#074a2e] overflow-hidden min-h-[calc(100vh-80px)] md:h-[calc(100vh-112px)] flex items-center font-sans py-8 md:py-0">
+    <section className="relative bg-gradient-to-br from-brand-green via-[#0a5d39] to-[#074a2e] overflow-hidden min-h-[calc(100vh-80px)] md:min-h-[calc(100vh-112px)] flex items-center font-sans py-8 md:py-0">
       {/* Animated Background Elements */}
       <div className="absolute inset-0">
         {/* Gradient Orbs */}
@@ -41,6 +42,9 @@ export default function HeroSection() {
                 </span> */}
               </h1>
             </div>
+
+            {/* Course buttons, 2026-12-26: straight under the H1 so the courses sit in the first phone screen */}
+            <HomeCoursePicker />
 
             {/* Description - More Compact */}
             <p className="hero-description text-[13px] sm:text-[15px] lg:text-[16px] leading-[20px] sm:leading-[24px] lg:leading-[26px] text-white/90 font-normal max-w-xl">
