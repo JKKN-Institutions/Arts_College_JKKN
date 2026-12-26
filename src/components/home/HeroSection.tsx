@@ -114,7 +114,7 @@ export default function HeroSection() {
           {/* lg and up: the 3-box enquiry card takes the photo's place (2026-10-16). White card,
               mockup #7 (user's pick 2026-10-22): the form's own 3-step strip replaces the old
               sub-line, so the heading sits straight above it. */}
-          <div className="hidden lg:block w-full rounded-[20px] bg-white shadow-[0_18px_40px_rgba(3,40,22,0.35)] p-6">
+          <div className="hidden lg:block lg:self-start w-full rounded-[20px] bg-white shadow-[0_18px_40px_rgba(3,40,22,0.35)] p-6">
             <h2 className="mb-4 text-xl font-bold text-[#032816] leading-snug">Get UG / PG course fee and admission details</h2>
             <ArtsEnquiryForm sourcePage="home-hero" compact bare />
           </div>
