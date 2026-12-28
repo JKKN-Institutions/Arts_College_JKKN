@@ -1,11 +1,11 @@
 ﻿'use client';
 
 import ProgrammeEnquirySection from "@/components/lead/ProgrammeEnquirySection";
+import ProgrammeTopFacts from "@/components/admissions/ProgrammeTopFacts";
 import BrochureWhatsAppLink from "@/components/lead/BrochureWhatsAppLink";
-import SanctionedSeatsLine from "@/components/admissions/SanctionedSeatsLine";
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
-import { BookOpen, Users, Award, Briefcase, GraduationCap, CheckCircle2, Clock, FileText, ChevronDown, ArrowRight, Sparkles, Camera, Video, Palette, Film, Monitor, Globe, DollarSign } from 'lucide-react';
+import { BookOpen, Award, Briefcase, GraduationCap, CheckCircle2, FileText, ChevronDown, ArrowRight, Sparkles, Camera, Video, Palette, Film, Monitor, Globe, DollarSign } from 'lucide-react';
 import CountUp from '@/components/ui/CountUp';
 import { bscViscomFaqs } from './faqs';
 
@@ -72,41 +72,35 @@ export default function BScVisualCommunicationPage() {
   return (
     <div className="min-h-screen bg-white">
       {/* Hero Banner Section */}
-      <section className="relative min-h-[70vh] flex items-center overflow-hidden py-12" style={{ backgroundColor: '#eaf1e2' }}>
+      <section className="relative overflow-hidden pt-5 pb-20 lg:pt-10 lg:pb-24" style={{ backgroundColor: '#eaf1e2' }}>
         <div className="container mx-auto px-4 relative z-10">
-          <RevealSection>
-            <div className="max-w-4xl mx-auto text-center">
-              <span className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-md px-5 py-2 rounded-full text-sm font-semibold mb-6 border border-white/90 text-gray-900">
+          {/* 2026-12-28: facts and the enquiry card right under the heading. Not inside RevealSection, so they
+              show at once and without JavaScript. DEP-109 / DEP-60: a course the CRM has no row for gets the
+              Call / WhatsApp card instead of the form. */}
+          <div className="mx-auto grid max-w-6xl items-start gap-5 lg:grid-cols-2 lg:gap-12">
+            <div className="text-left">
+              <span className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-md px-5 py-2 rounded-full text-sm font-semibold mb-3 border border-white/90 text-gray-900">
                 <GraduationCap className="w-4 h-4 text-brand-green" />
                 UGC 2(f) & 12(B) Recognised College
               </span>
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 text-brand-green">
+              <h1 className="text-3xl sm:text-4xl xl:text-5xl font-bold mb-4 leading-tight text-brand-green">
                 Bachelor of Science in{' '}
                 <span className="text-brand-green">
                   Visual Communication
                 </span>
               </h1>
+              <ProgrammeTopFacts path="self-finance/ug/bsc-visual-communication" />
+            </div>
+            <ProgrammeEnquirySection slug="bsc-visual-communication-self-finance" name={"B.Sc. Visual Communication"} category="Self-Finance" inHero />
+          </div>
+          <RevealSection>
+            <div className="max-w-4xl mx-auto mt-8 text-center">
               <p className="text-xl md:text-2xl font-medium mb-6 text-gray-700">
                 B.Sc Viscom · a three-year Periyar University degree · Komarapalayam, Tamil Nadu
               </p>
               <p className="text-base text-gray-700 mb-6">
                 Viscom full form: Visual Communication. Open to +2 students from any group.
               </p>
-
-              <div className="flex flex-wrap justify-center gap-4 mb-8">
-                <div className="flex items-center gap-2 bg-white/70 backdrop-blur-sm px-4 py-2 rounded-lg border border-white/80 text-gray-900">
-                  <Clock className="w-5 h-5 text-brand-green" />
-                  <span>3 Years Duration</span>
-                </div>
-                <div className="flex items-center gap-2 bg-white/70 backdrop-blur-sm px-4 py-2 rounded-lg border border-white/80 text-gray-900">
-                  <FileText className="w-5 h-5 text-brand-green" />
-                  <span>6 Semesters</span>
-                </div>
-                <div className="flex items-center gap-2 bg-white/70 backdrop-blur-sm px-4 py-2 rounded-lg border border-white/80 text-gray-900">
-                  <Users className="w-5 h-5 text-brand-green" />
-                  <span>Full-Time Programme</span>
-                </div>
-              </div>
 
               <div className="flex flex-wrap justify-center gap-4">
                 <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=cas.jkkn.ac.in&utm_campaign=programmes-self-finance-ug-bsc-visual-communication" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-brand-green hover:bg-brand-green/90 text-white px-7 py-3 rounded-lg font-semibold shadow-lg hover:shadow-xl transition-all hover:-translate-y-1">
@@ -146,10 +140,6 @@ export default function BScVisualCommunicationPage() {
           </div>
         </div>
       </section>
-
-      {/* Enquiry form high on the page (DEP-109, 2026-11-13) */}
-      <SanctionedSeatsLine path="self-finance/ug/bsc-visual-communication" />
-      <ProgrammeEnquirySection slug="bsc-visual-communication-self-finance" name={"B.Sc. Visual Communication"} category="Self-Finance" />
 
       {/* Programme Overview */}
       <section className="py-16 bg-brand-cream">

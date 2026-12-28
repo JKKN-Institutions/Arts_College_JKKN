@@ -1,10 +1,9 @@
 'use client';
 
 import ProgrammeEnquirySection from "@/components/lead/ProgrammeEnquirySection";
-import { FEE_YEAR, mqFee } from "@/data/self-finance-fees";
+import ProgrammeTopFacts from "@/components/admissions/ProgrammeTopFacts";
 import BrochureWhatsAppLink from "@/components/lead/BrochureWhatsAppLink";
 import { useState, useEffect, useRef } from 'react';
-import SanctionedSeatsLine from "@/components/admissions/SanctionedSeatsLine";
 import Image from 'next/image';
 import {
   GraduationCap,
@@ -22,12 +21,10 @@ import {
   Briefcase,
   Sparkles,
   ArrowRight,
-  Clock,
-  Target,
+    Target,
   Globe,
   FileText,
-  DollarSign
-} from 'lucide-react';
+  } from 'lucide-react';
 import CountUp from '@/components/ui/CountUp';
 import Marquee from '@/components/ui/Marquee';
 
@@ -240,7 +237,7 @@ export default function BCAPage() {
     },
     {
       question: "Can Commerce or Arts students join BCA?",
-      answer: "Yes! BCA is open to students from Science (PCM/PCB/Computer Science), Commerce, Arts, and Diploma holders. Mathematics in 10+2 is preferred but not mandatory at JKKN."
+      answer: "Yes, if your +2 included Mathematics, Computer Science, Computer Applications, Information Technology, Computer Technology, Business Mathematics or Statistics (Periyar University eligibility, 2026-27). Students who did not study Mathematics attend a bridge course in Mathematics of at least 15 days."
     },
     {
       question: "What is the difference between BCA and B.Sc Computer Science?",
@@ -259,42 +256,32 @@ export default function BCAPage() {
   return (
     <>
       {/* Hero Banner Section */}
-      <section className="relative min-h-[70vh] flex items-center overflow-hidden py-12" style={{ backgroundColor: '#eaf1e2' }}>
+      <section className="relative overflow-hidden pt-5 pb-10 lg:pt-10" style={{ backgroundColor: '#eaf1e2' }}>
         <div className="container mx-auto px-4 relative z-10">
-          <RevealSection>
-            <div className="max-w-4xl mx-auto text-center">
-              <span className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-md px-5 py-2 rounded-full text-sm font-semibold mb-6 border border-white/90 text-gray-900">
+          {/* 2026-12-28: facts and the enquiry card right under the heading. Not inside RevealSection, so they
+              show at once and without JavaScript. DEP-109 / DEP-60: a course the CRM has no row for gets the
+              Call / WhatsApp card instead of the form. */}
+          <div className="mx-auto grid max-w-6xl items-start gap-5 lg:grid-cols-2 lg:gap-12">
+            <div className="text-left">
+              <span className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-md px-5 py-2 rounded-full text-sm font-semibold mb-3 border border-white/90 text-gray-900">
                 <GraduationCap className="w-4 h-4 text-brand-green" />
                 Self-Finance Programme
               </span>
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 text-brand-green">
+              <h1 className="text-3xl sm:text-4xl xl:text-5xl font-bold mb-4 leading-tight text-brand-green">
                 Bachelor of{' '}
                 <span className="text-brand-green">
                   Computer Applications
                 </span>
               </h1>
+              <ProgrammeTopFacts path="self-finance/ug/bca" />
+            </div>
+            <ProgrammeEnquirySection slug="bca-self-finance" name={"BCA"} category="Self-Finance" inHero />
+          </div>
+          <RevealSection>
+            <div className="max-w-4xl mx-auto mt-8 text-center">
               <p className="text-xl md:text-2xl font-medium mb-6 text-gray-700">
                 Build a Successful Career in Software Development & Technology
               </p>
-
-              <div className="flex flex-wrap justify-center gap-4 mb-8">
-                <div className="flex items-center gap-2 bg-white/70 backdrop-blur-sm px-4 py-2 rounded-lg border border-white/80 text-gray-900">
-                  <Clock className="w-5 h-5 text-brand-green" />
-                  <span>3 Years Duration</span>
-                </div>
-                <div className="flex items-center gap-2 bg-white/70 backdrop-blur-sm px-4 py-2 rounded-lg border border-white/80 text-gray-900">
-                  <BookOpen className="w-5 h-5 text-brand-green" />
-                  <span>6 Semesters</span>
-                </div>
-                <div className="flex items-center gap-2 bg-white/70 backdrop-blur-sm px-4 py-2 rounded-lg border border-white/80 text-gray-900">
-                  <Users className="w-5 h-5 text-brand-green" />
-                  <span>Full-Time Programme</span>
-                </div>
-                <div className="flex items-center gap-2 bg-white/70 backdrop-blur-sm px-4 py-2 rounded-lg border border-white/80 text-gray-900">
-                  <DollarSign className="w-5 h-5 shrink-0 text-brand-green" />
-                  <span>{mqFee('self-finance/ug/bca')} Annual Fee (MQ) {FEE_YEAR} · GQ: As Per Government Norm</span>
-                </div>
-              </div>
 
               <div className="flex flex-wrap justify-center gap-4">
                 <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=cas.jkkn.ac.in&utm_campaign=programmes-self-finance-ug-bca" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-brand-green hover:bg-brand-green/90 text-white px-7 py-3 rounded-lg font-semibold shadow-lg hover:shadow-xl transition-all hover:-translate-y-1">
@@ -340,9 +327,6 @@ export default function BCAPage() {
         </div>
       </section> */}
 
-      {/* Enquiry form high on the page (DEP-109, 2026-11-13) */}
-      <SanctionedSeatsLine path="self-finance/ug/bca" />
-      <ProgrammeEnquirySection slug="bca-self-finance" name={"BCA"} category="Self-Finance" />
 
       {/* Programme Overview */}
       <section className="py-16 bg-brand-cream">

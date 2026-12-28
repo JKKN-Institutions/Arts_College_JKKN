@@ -27,12 +27,14 @@ type Props = {
   name: string
   category: "Aided" | "Self-Finance"
   proposed?: boolean
+  /** Inside the page hero, beside the facts (2026-12-28, all but the proposed and Clinical Lab pages): no white band. */
+  inHero?: boolean
 }
 
-export default function ProgrammeEnquirySection({ slug, name, category, proposed = false }: Props) {
+export default function ProgrammeEnquirySection({ slug, name, category, proposed = false, inHero = false }: Props) {
   const canRecord = crmCanRecord({ slug, category })
   return (
-    <section aria-label="Admission enquiry" id="enquiry" className="bg-white px-4 py-10 sm:py-12">
+    <section aria-label="Admission enquiry" id="enquiry" className={inHero ? "scroll-mt-24" : "bg-white px-4 py-10 sm:py-12"}>
       <div className="mx-auto max-w-xl">
         {canRecord ? (
           <TopEnquiryCard
